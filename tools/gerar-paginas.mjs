@@ -54,6 +54,7 @@ for (const st of S) {
   const alt = `${st.name}: ${st.talk ? "rádio de conversa" : n + " músicas"} de GTA 6, com capas de álbuns`;
   let h = swapMeta(html, meta({ title, desc, url, img: SITE + "og/" + st.id + ".jpg", alt, ld }));
   h = h.replace(/href="(favicon\.svg|apple-touch-icon\.png|manifest\.webmanifest)"/g, 'href="../$1"');
+  h = h.replace(/href="fonts\//g, 'href="../fonts/').replace(/url\(fonts\//g, "url(../fonts/");
   h = h.replace('<h1 id="h1">Dial de Leonida <span class="fq">todas as músicas de GTA 6</span></h1>', `<h1 id="h1">${esc(st.name)} <span class="fq">músicas da rádio de GTA 6</span></h1>`);
   const list = st.talk ? `<p class="talk">Rádio de conversa, sem lista de músicas. ${esc(st.desc)}.</p>`
     : `<ol>${st.list.map(s => `<li>${esc(pretty(s.artist))} – ${esc(pretty(s.title))}${s.isNew ? " ★" : ""}</li>`).join("")}</ol>`;
