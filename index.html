@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dial de Leonida – músicas das rádios de GTA 6</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#e23e78">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -38,7 +41,7 @@ button,input{font:inherit;color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 
 /* Hero */
-.hero{padding:36px 0 18px;position:relative;overflow:hidden}
+.hero{padding-top:36px;padding-bottom:18px;position:relative;overflow:hidden}
 .hero h1{font-family:"Bricolage Grotesque",Manrope,system-ui,sans-serif;font-weight:800;font-size:clamp(40px,7vw,84px);line-height:.92;letter-spacing:-.03em;margin:0;max-width:11ch}
 .hero h1 .fq{display:block;background:linear-gradient(90deg,var(--accent),var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{color:var(--muted);max-width:56ch;margin:14px 0 0}
@@ -1147,11 +1150,20 @@ function initials(a){
 const COVER_KEY="gta6covers";
 let COV={};try{COV=JSON.parse(localStorage.getItem(COVER_KEY)||"{}")}catch(e){}
 let covSaveT;
+/* covers.json: capas pré-geradas, iguais para todos os visitantes (tem prioridade sobre o cache local) */
+let SHARED=null;
+const known=k=>k in COV||(SHARED&&k in SHARED);
+fetch("covers.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{
+  SHARED=d||{};
+  document.querySelectorAll(".cover[data-k]").forEach(c=>{const u=SHARED[c.dataset.k];if(u&&!c.querySelector("img"))addImg(c,u)});
+  pump();
+});
+function addImg(c,url){const i=new Image();i.alt="";i.onerror=()=>i.remove();i.src=url;c.appendChild(i)}
 function saveCov(){clearTimeout(covSaveT);covSaveT=setTimeout(()=>{try{localStorage.setItem(COVER_KEY,JSON.stringify(COV))}catch(e){}},600)}
 function cover(s){
   const st=byId[s.st],h=hashStr(s.artist);
   const c2=`hsl(${h%360} 70% 42%)`;
-  const url=COV[s.key];
+  const url=(SHARED&&SHARED[s.key])||COV[s.key];
   const img=url?`<img src="${esc(url)}" alt="" loading="lazy" onerror="this.remove()">`:"";
   return `<span class="cover" data-k="${esc(s.key)}" data-a="${esc(s.artist)}" data-t="${esc(s.title)}" style="--c:${st.c};--c2:${c2};--ang:${(h%4)*45+100}deg" aria-hidden="true">${esc(initials(s.artist))}${img}</span>`;
 }
@@ -1200,20 +1212,22 @@ const pending=new Set(),queue=[];let active=0;
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);request(e.target)}}),{rootMargin:"400px"}):null;
 function observeCovers(){
   if(!io) return;
-  document.querySelectorAll(".cover[data-k]").forEach(el=>{if(!(el.dataset.k in COV))io.observe(el)});
+  document.querySelectorAll(".cover[data-k]").forEach(el=>{if(!known(el.dataset.k))io.observe(el)});
 }
 function request(el){
-  const k=el.dataset.k;if(k in COV||pending.has(k)) return;
+  const k=el.dataset.k;if(known(k)||pending.has(k)) return;
   pending.add(k);queue.push({k,a:el.dataset.a,t:el.dataset.t});pump();
 }
 function pump(){
+  if(!SHARED) return; // espera o covers.json
   while(active<3&&queue.length){
-    const job=queue.shift();active++;
+    const job=queue.shift();
+    if(SHARED[job.k]!==undefined){pending.delete(job.k);continue}
+    active++;
     lookup(job.a,job.t).then(url=>{
       COV[job.k]=url||"";saveCov();
       if(url) document.querySelectorAll(`.cover[data-k="${CSS.escape(job.k)}"]`).forEach(c=>{
-        if(c.querySelector("img")) return;
-        const i=new Image();i.alt="";i.onerror=()=>i.remove();i.src=url;c.appendChild(i);
+        if(!c.querySelector("img")) addImg(c,url);
       });
     }).catch(()=>{/* falha de rede: tenta de novo na próxima visita */})
       .finally(()=>{pending.delete(job.k);active--;setTimeout(pump,200)});
