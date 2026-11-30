@@ -1456,13 +1456,24 @@ function renderMain(){
   const secs=html.split(/(?=<section class="grp")/),FIRST=3,tok=++renderTok;
   $("main").innerHTML= pick+(total||(!filtering&&html) ? summary+favbar+secs.slice(0,FIRST).join("") :
     `<div class="empty"><b>Nenhuma faixa encontrada</b>${emptyMsg}<br><br><button class="linkbtn" id="reset">Limpar filtros</button></div>`);
-  if((total||(!filtering&&html))&&secs.length>FIRST){
-    const later=window.requestIdleCallback?f=>requestIdleCallback(f,{timeout:300}):f=>setTimeout(f,16);
-    let i=FIRST;const step=()=>{if(tok!==renderTok)return;$("main").insertAdjacentHTML("beforeend",secs.slice(i,i+3).join(""));i+=3;observeCovers();if(i<secs.length)later(step)};
-    later(step);
-  }
+  pendingSecs=(total||(!filtering&&html))?secs.slice(FIRST):[];
+  armMore();
 }
-let renderTok=0;
+/* o resto da lista é desenhado conforme a pessoa rola (sentinela perto do fim) */
+let renderTok=0,pendingSecs=[],moreIO=null;
+function renderMore(n=3){
+  if(!pendingSecs.length)return;
+  const sen=$("more");if(sen)sen.remove();
+  $("main").insertAdjacentHTML("beforeend",pendingSecs.splice(0,n).join(""));
+  observeCovers();armMore();
+}
+function armMore(){
+  if(!pendingSecs.length)return;
+  $("main").insertAdjacentHTML("beforeend",'<div id="more" aria-hidden="true" style="height:1px"></div>');
+  if(!("IntersectionObserver" in window)){renderMore(pendingSecs.length);return}
+  moreIO=moreIO||new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting))renderMore()},{rootMargin:"1500px 0px"});
+  moreIO.observe($("more"));
+}
 
 $("main").addEventListener("click",e=>{
   const cv=e.target.closest("button.cover");
@@ -1590,6 +1601,7 @@ function locate(k){
   const s=songByKey[k];if(!s)return;
   const find=()=>document.querySelector(`#main .song[data-k="${CSS.escape(k)}"]`);
   let el=find();
+  if(!el&&pendingSecs.length){renderMore(pendingSecs.length);el=find()}
   if(!el){state.q="";$("q").value="";state.genre=null;state.onlyNew=false;state.onlyFav=false;state.pick=null;state.view="radio";state.station=tuned&&byId[tuned].list.some(x=>x.key===k)?tuned:s.st;update();el=find()}
   if(!el)return;
   el.scrollIntoView({block:"center",behavior:SMOOTH});
