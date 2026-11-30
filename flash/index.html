@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--META-->
+<title>Flash FM – músicas da rádio de GTA 6 · Dial de Leonida</title>
+<meta name="description" content="Todas as 90 músicas da Flash FM (pop) em GTA 6, com Addison Rae, Adéla, Aluna, Ariana Grande e mais. Ouça prévias e abra no Spotify, Apple Music, Deezer ou YouTube.">
+<link rel="canonical" href="https://npbandeira.github.io/gta6-radios/flash/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dial de Leonida">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Flash FM – músicas da rádio de GTA 6 · Dial de Leonida">
+<meta property="og:description" content="Todas as 90 músicas da Flash FM (pop) em GTA 6, com Addison Rae, Adéla, Aluna, Ariana Grande e mais. Ouça prévias e abra no Spotify, Apple Music, Deezer ou YouTube.">
+<meta property="og:url" content="https://npbandeira.github.io/gta6-radios/flash/">
+<meta property="og:image" content="https://npbandeira.github.io/gta6-radios/og/flash.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/META-->
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#e23e78">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf5f1; --surface:#ffffff; --surface-2:#f4ebe6; --ink:#24163d; --muted:#6c5f80;
+  --line:#e7dcd6; --accent:#e23e78; --accent-ink:#ffffff; --sun:#ff9f5a; --sea:#0e9e95;
+  --chip:#efe4de; --mark:#ffd9a8;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1230; --surface:#251a3f; --surface-2:#2e2250; --ink:#f6eefc; --muted:#b4a6cc;
+    --line:#3a2d5c; --accent:#ff5c94; --accent-ink:#1b1230; --sun:#ffb27a; --sea:#3fe0d2;
+    --chip:#30245a; --mark:#7a3d5f; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1230; --surface:#251a3f; --surface-2:#2e2250; --ink:#f6eefc; --muted:#b4a6cc;
+  --line:#3a2d5c; --accent:#ff5c94; --accent-ink:#1b1230; --sun:#ffb27a; --sea:#3fe0d2;
+  --chip:#30245a; --mark:#7a3d5f; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 190px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* Hero */
+.hero{padding-top:36px;padding-bottom:18px;position:relative;overflow:hidden}
+.hero h1{font-family:"Bricolage Grotesque",Manrope,system-ui,sans-serif;font-weight:800;font-size:clamp(40px,7vw,84px);line-height:.92;letter-spacing:-.03em;margin:0;max-width:11ch}
+.hero h1 .fq{display:block;background:linear-gradient(90deg,var(--accent),var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:56ch;margin:14px 0 0}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.stats b{font-family:"Bricolage Grotesque",sans-serif;font-size:28px;display:block;line-height:1}
+.stats span{color:var(--muted);font-size:13px}
+
+/* Sticky toolbar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0 10px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 280px;position:relative}
+.search input{width:100%;padding:12px 40px 12px 42px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);font-size:16px}
+.search input:focus{border-color:var(--accent);outline:none}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:600 12px Manrope,sans-serif;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:1px 7px}
+.clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:var(--chip);border-radius:50%;width:28px;height:28px;cursor:pointer;display:none}
+.seg{display:inline-flex;background:var(--chip);border-radius:12px;padding:3px}
+.seg button{border:0;background:none;padding:8px 12px;border-radius:9px;cursor:pointer;font-weight:600;font-size:13.5px;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(36,22,61,.12)}
+.toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:600;font-size:13.5px;padding:8px 12px;border-radius:12px;background:var(--chip);border:0}
+.toggle[aria-pressed="true"]{background:var(--sun);color:#2a1500}
+.genres{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.genres::-webkit-scrollbar{display:none}
+.g{flex:0 0 auto;border:1.5px solid var(--line);background:transparent;padding:6px 12px;border-radius:999px;cursor:pointer;font-size:13.5px;font-weight:600;white-space:nowrap}
+.g[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.g small{opacity:.6;font-weight:500;margin-left:4px}
+
+/* The dial */
+.dialwrap{position:relative;margin-top:10px}
+.dial{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.st{flex:0 0 auto;scroll-snap-align:start;width:128px;text-align:left;border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 11px 9px;cursor:pointer;position:relative;overflow:hidden}
+.st::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.st .n{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;line-height:1.1;display:block;padding-left:4px}
+.st .k{font-size:12px;color:var(--muted);display:block;padding-left:4px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st .q{position:absolute;right:9px;top:8px;font-size:11.5px;font-weight:700;color:var(--muted)}
+.st[aria-pressed="true"]{border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,var(--surface))}
+.st.dim{opacity:.38}
+.st.all{width:96px}
+.st.all::before{background:linear-gradient(var(--accent),var(--sun),var(--sea))}
+
+/* Results */
+main{padding:18px 0 60px}
+.summary{color:var(--muted);font-size:14px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.summary b{color:var(--ink)}
+.linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0}
+.grp{margin:0 0 26px;content-visibility:auto;contain-intrinsic-size:auto 900px}
+.grp h2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em}
+.grp h2 .dot{width:12px;height:12px;border-radius:50%;background:var(--c);align-self:center;flex:0 0 auto}
+.grp h2 small{font-family:Manrope,sans-serif;font-weight:500;font-size:14px;color:var(--muted)}
+.grp h2 .acts{margin-left:auto;display:flex;gap:6px;align-self:center}
+.chipbtn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:7px 12px;font:700 13px Manrope,sans-serif;cursor:pointer;background:var(--chip);color:var(--ink);text-decoration:none;white-space:nowrap}
+.chipbtn:hover{background:color-mix(in srgb,var(--c,var(--accent)) 22%,var(--chip))}
+.chipbtn.tune{background:var(--c,var(--accent));color:#fff}
+.chipbtn.tune:hover{filter:brightness(1.08);background:var(--c,var(--accent))}
+.chipbtn svg{width:15px;height:15px}
+.favbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:-4px 0 18px}
+.favbar small{color:var(--muted);font-size:12.5px;flex-basis:100%}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -8px 28px rgb(20 10 40/.12);animation:slideup .22s ease-out}
+@keyframes slideup{from{transform:translateY(100%)}to{transform:none}}
+.player[hidden]{display:none}
+.pbar{height:4px;background:var(--line);cursor:pointer;position:relative}
+.pbar::before{content:"";position:absolute;inset:-8px 0}
+.pbar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--sun))}
+.pin{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.pcov{width:46px;height:46px;border-radius:10px;flex:0 0 auto;background:linear-gradient(135deg,var(--c,var(--accent)),var(--sun)) center/cover;display:grid;place-items:center;color:#fff;font:800 16px "Bricolage Grotesque",sans-serif}
+.pinfo{flex:1;min-width:0}
+.pinfo b,.pinfo span,.pinfo em{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pinfo em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--c,var(--accent))}
+.pinfo span{color:var(--muted);font-size:13.5px}
+.pctl{display:flex;align-items:center;gap:4px}
+.pctl button,.pclose{border:0;background:none;color:var(--ink);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.pctl button:hover,.pclose:hover{background:var(--chip)}
+.pctl svg{width:20px;height:20px;fill:currentColor}
+.pctl .pp{width:46px;height:46px;background:var(--ink);color:var(--bg)}
+.pctl .pp:hover{background:var(--ink);filter:brightness(1.2)}
+.pclose{color:var(--muted);font-size:16px}
+.player.tuning .pinfo b{animation:pulse .5s infinite alternate}
+body.has-player{padding-bottom:84px}
+body.has-player .top{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+body.has-player .toast{bottom:100px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:2px 18px}
+.song{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px solid var(--line);min-width:0}
+.song .t{font-weight:700;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.song .a{display:block;color:var(--muted);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;border:0;background:none;padding:0;text-align:left;max-width:100%}
+.song .a:hover{color:var(--accent);text-decoration:underline}
+.song .body{flex:1;min-width:0}
+.tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:3px}
+.tag{font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--chip);color:var(--muted);border:0;cursor:pointer}
+.tag.st2{background:color-mix(in srgb,var(--c) 18%,var(--surface));color:var(--ink)}
+.new{background:var(--sun);color:#2a1500;cursor:default}
+.cover{flex:0 0 auto;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:16px;letter-spacing:-.02em;text-shadow:0 1px 2px rgba(0,0,0,.25);background:linear-gradient(var(--ang),var(--c),var(--c2));position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(255,255,255,.28);right:-9px;bottom:-9px}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;animation:fadein .3s}
+button.cover{border:0;padding:0;cursor:pointer}
+.cover .pvi{position:absolute;inset:0;z-index:3;display:grid;place-items:center;background:rgb(20 10 40/.45);opacity:0;transition:opacity .15s}
+.cover .pvi svg{width:20px;height:20px;fill:#fff;filter:drop-shadow(0 1px 2px rgb(0 0 0/.4))}
+.cover:hover .pvi,.cover:focus-visible .pvi,.cover.playing .pvi,.cover.loading .pvi{opacity:1}
+.cover .pvi .pa{display:none}.cover.playing .pvi .pl{display:none}.cover.playing .pvi .pa{display:block}
+.cover.loading .pvi svg{animation:pulse .8s infinite alternate}
+@keyframes pulse{to{opacity:.35}}
+.cover .pvb{position:absolute;left:0;bottom:0;height:3px;width:calc(var(--p,0)*100%);background:var(--sun);z-index:4}
+.cover.nopv .pvi{background:rgb(20 10 40/.6)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgb(0 0 0/.25);animation:fadein .15s;max-width:calc(100vw - 32px)}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.fav{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:0;background:none;cursor:pointer;color:var(--muted);font-size:17px;line-height:1}
+.fav[aria-pressed="true"]{color:var(--accent)}
+.fav:hover{background:var(--chip)}
+.pick{background:color-mix(in srgb,var(--sun) 22%,var(--surface));border:1.5px solid var(--sun);border-radius:16px;padding:8px 14px 4px;margin:0 0 20px}
+.pick p{margin:4px 0 0;font-weight:700;font-size:13px;color:var(--muted)}
+.pick .song{border-bottom:0}
+.yt{flex:0 0 auto;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--muted);text-decoration:none}
+.yt:hover,.yt[aria-expanded="true"]{background:var(--chip);color:var(--accent)}
+.yt{border:0;background:none;cursor:pointer}
+.plat{position:fixed;z-index:50;min-width:230px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgb(20 10 40/.22);padding:6px;animation:fadein .12s}
+.plat .hd{padding:6px 10px 8px;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line);margin-bottom:4px;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plat a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;color:inherit;text-decoration:none;font-weight:700;font-size:14px}
+.plat a:hover,.plat a:focus-visible{background:var(--chip)}
+.plat .dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800;flex:0 0 auto}
+.plat .k{margin-left:auto;font-size:11.5px;font-weight:500;color:var(--muted)}
+.plat .k.ok{color:var(--sea);font-weight:700}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
+.talk{background:var(--surface-2);border-radius:14px;padding:14px 16px;color:var(--muted);max-width:60ch}
+.empty{text-align:center;padding:60px 20px;color:var(--muted)}
+.empty b{display:block;color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font-size:22px;margin-bottom:6px}
+.top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);cursor:pointer;display:none;font-size:18px;z-index:6}
+footer{color:var(--muted);font-size:13px;padding:20px 0 40px;border-top:1px solid var(--line)}
+@media (max-width:640px){
+  .wrap{padding:0 14px}
+  .hero{padding-top:22px}
+  .list{grid-template-columns:1fr}
+  .search kbd{display:none}
+  .st{width:116px}
+  .row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:0 14px}
+  .row::-webkit-scrollbar{display:none}
+  .search{flex:0 0 78vw}
+  .row>*{flex-shrink:0}
+  .seg button,.toggle{white-space:nowrap}
+  .bar.compact{padding:8px 0 6px}
+  .bar.compact .genres{display:none}
+  .bar.compact .dialwrap{margin-top:8px}
+  .bar.compact .st{padding:6px 9px;width:auto}
+  .bar.compact .st .k,.bar.compact .st .q{display:none}
+  .grp h2 .acts{margin-left:0;flex-basis:100%}
+  .pctl .pv{display:none}
+}
+@media (prefers-reduced-motion:no-preference){
+  .st,.g,.seg button{transition:background .15s,border-color .15s,opacity .15s}
+}
+</style>
+</head>
+<body>
+<header class="wrap hero">
+  <h1 id="h1">Flash FM <span class="fq">músicas da rádio de GTA 6</span></h1>
+  <p>Busque por música ou artista, filtre por rádio ou gênero e veja em quais estações cada faixa toca. Toque no nome de um artista para ver todas as músicas dele.</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="row">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Buscar música ou artista…" autocomplete="off" aria-label="Buscar música ou artista">
+        <kbd id="kbd">/</kbd>
+        <button class="clear" id="clear" aria-label="Limpar busca">✕</button>
+      </label>
+      <div class="seg" role="group" aria-label="Organizar por">
+        <button data-view="radio" aria-pressed="true">Por rádio</button>
+        <button data-view="az" aria-pressed="false">Artistas A–Z</button>
+      </div>
+      <button class="toggle" id="onlyNew" aria-pressed="false">★ Só inéditas</button>
+      <button class="toggle" id="onlyFav" aria-pressed="false">♥ Favoritas <span id="favN"></span></button>
+      <button class="toggle" id="rand">🎲 Sortear</button>
+    </div>
+    <div class="genres" id="genres" role="group" aria-label="Filtrar por gênero"></div>
+    <div class="dialwrap"><div class="dial" id="dial" role="group" aria-label="Filtrar por rádio"></div></div>
+  </div>
+</div>
+
+<main class="wrap" id="main" aria-live="polite"><section class="grp"><h2>Flash FM<small>Pop · 90 faixas</small></h2><ol><li>Addison Rae – Fame Is a Gun</li><li>Adéla – Ain’t in LA</li><li>Aluna &amp; Jayda G – Mine O’ Mine</li><li>Ariana Grande – Break Free (feat. Zedd)</li><li>Billie Eilish – LUNCH</li><li>Booty Luv – Shine</li><li>Britney Spears – Gimme More</li><li>Brittany Howard – Prove It To You</li><li>CA7RIEL &amp; Paco Amoroso, PinkPantheress, Fred again.. &amp; Etienne de Crécy – Sexy Magic</li><li>Calvin Harris – Feels (feat. Pharrell Williams, Katy Perry &amp; Big Sean)</li><li>CamelPhat &amp; Elderbrook – Cola</li><li>Camila Cabello – Havana (feat. Young Thug)</li><li>Camila Cabello – Sweet Like Candy</li><li>Carly Rae Jepsen – Run Away With Me</li><li>Chappell Roan – HOT TO GO!</li><li>Charli XCX – Good Ones</li><li>chloe moriondo – oyster</li><li>Ciara – Love Sex Magic (feat. Justin Timberlake)</li><li>Coldplay – Adventure of a Lifetime</li><li>Daft Punk – Around the World</li><li>Disclosure – Jaded</li><li>Doechii &amp; SZA – Persuasive</li><li>Drake – Hold On, We’re Going Home (feat. Majid Jordan)</li><li>Dua Lipa – Go Easy</li><li>Dua Lipa – Houdini</li><li>Echosmith – Cool Kids</li><li>Ella Langley – Be Her</li><li>Foster the People – Pumped Up Kicks</li><li>Frank Ocean – Lost</li><li>Garbage – Only Happy When It Rains</li><li>George Michael – Fastlove, Pt. 1</li><li>Goldfrapp – Strict Machine</li><li>Gorillaz – DARE (feat. Shaun Ryder &amp; Roses Gabor)</li><li>Gwen Stefani – Rich Girl (feat. Eve)</li><li>Gwen Stefani – What You Waiting For?</li><li>Jeannie – Mantra</li><li>JENNIE – Power Trip</li><li>Jennifer Paige – Crush</li><li>Jessie Murph &amp; Jelly Roll – Wild Ones</li><li>JISOO – earthquake</li><li>Justice – DVNO</li><li>Justin Bieber – Friends (feat. BloodPop®)</li><li>Justin Bieber – SWEET SPOT (feat. Sexyy Red)</li><li>KATSEYE – Gabriela</li><li>Kele – Tenderoni</li><li>Kelly Rowland – Motivation (feat. Lil Wayne)</li><li>Kenya Grace – Mr. Cool</li><li>Kevin Lyttle – Turn Me On</li><li>Kodak Black – Skrilla</li><li>Kylie Minogue – Spinning Around</li><li>La Roux – Bulletproof</li><li>Lana Del Rey – Crazy For You</li><li>LISA – Sawadika</li><li>Lorde – Green Light</li><li>Madonna – Give Me All Your Luvin’ (feat. Nicki Minaj &amp; M.I.A.)</li><li>Major Lazer, DJ Snake &amp; MØ – Lean On</li><li>Mandy Moore – Candy</li><li>Mariah Carey – Someday</li><li>MGMT – Electric Feel</li><li>Moloko – Forever More</li><li>Morgan Wallen – Last Thing You Need</li><li>Natasha Bedingfield – Unwritten</li><li>Ol’ Dirty Bastard &amp; Kelis – Got Your Money</li><li>Olivia Rodrigo – good 4 u</li><li>Phoenix – 1901</li><li>PinkPantheress – Illegal</li><li>Prospa – So Hot (feat. Halsey)</li><li>Rihanna – Only Girl (In the World)</li><li>Rina Sawayama – TRDWFE</li><li>Robyn – Show Me Love</li><li>Robyn, CA7RIEL &amp; Paco Amoroso – Blow My Mind (CA7RIEL &amp; Paco Amoroso Version)</li><li>Rose Gray – All Again</li><li>Sam Fender – People Watching</li><li>Santigold – Disparate Youth</li><li>Sia – Cheap Thrills</li><li>Slayyyter – DANCE…</li><li>Tate McRae – Sports Car</li><li>Texas – Inner Smile</li><li>The Black Keys – No Rain, No Flowers</li><li>The Ting Tings – That’s Not My Name</li><li>The Weeknd – Wanderlust</li><li>Tove Lo – Blood In Your Eyes</li><li>Tove Lo &amp; SG Lewis – HEAT</li><li>TSHA &amp; Rose Gray – Girls</li><li>U2 – Lemon</li><li>Usher – DJ Got Us Fallin’ In Love (feat. Pitbull)</li><li>X-Press 2 – Lazy (feat. David Byrne)</li><li>Xpansions – Move Your Body</li><li>Zara Larsson – Fast Emotion</li><li>Zara Larsson &amp; PinkPantheress – Midnight Sun (Girls Trip)</li></ol></section></main>
+<footer class="wrap">Fonte: lista publicada pela Rolling Stone Brasil / Terra em 24 nov. 2026. ★ indica faixa inédita, exclusiva do jogo. “Músicas adicionais” são faixas que tocam no jogo fora das rádios. Capas, prévias de 30 s e links diretos vêm do Deezer, do Apple Music e do Spotify, encontrados automaticamente; alguns podem não corresponder à faixa. Toque na capa para ouvir a prévia.<br><br><b>Projeto de fã, sem fins lucrativos.</b> Não tem ligação com a Rockstar Games nem com a Take-Two Interactive. GTA, Grand Theft Auto, os nomes das rádios e as músicas pertencem aos seus respectivos donos. As prévias de 30 s são servidas pelo Deezer e pelo Apple Music.</footer>
+<button class="top" id="top" aria-label="Voltar ao topo">↑</button>
+
+<script>window.ROOT="../";window.PRESET="flash";</script>
+<script>
+const S = [
+{id:"afrobank",name:"AfroBank FM",genre:"Africana",desc:"Música africana",c:"#e8a317",songs:`Alafia|Assanssan
+Alaska|Accuse
+Asake|Joha
+Ayra Starr|SEX BILLS BASS THRILLS*
+Balcony Mix Africa, Lady Du, Focalistic, Major League DJz, LuuDadeejay, Aunty Gelato|Government
+Burna Boy|Bigger
+Burna Boy|Giza (feat. Seyi Vibez)
+Ciza, Jazzwrld, Thukuthela|Isaka (6am)
+De Mogul Sa|Oe Batla Kae (feat. Ms Mo & Makhensa)
+DJ Lag, Robot Boii, Kamo Mphela|Shay'sana
+DopeNation|Kakalika
+Eparapo, Dele Sosimi, Bayaka (IT)|From London to Lagos (Bayaka Remix)
+Fireboy DML|YAWA
+Hugh Masekela|Run No More (A Vuo Mo)
+Kiki Gyan|Keep On Dancing
+Manu Dibango|Goro City
+NO11 & Ayjay bobo|HOW FAR (feat. Monochrome)*
+Ntombi Ndaba|Tomorrow
+Ofege|Burning Jungle
+Omah Lay|Holy Ghost
+Orlando Julius|Disco Hi-Life
+Oumou Sangaré|Sarama
+Pat Thomas, Ebo Taylor|Gye Wani
+Penny Penny|Milandu Bhe (Dr Moruti Remix)
+Phyno & Burna Boy|Do I (Remix)
+Souley Kanté|Bi Magni
+Tony Allen & The Afro Messengers|No Discrimination
+Uncle Waffles|Wadibusa (feat. Royal MusiQ, OHP Sage, Pcee)
+William Onyeabor|Fantastic Man
+Yoruba Singers|Black Pepper
+Zaylevelten|Guap Up`},
+{id:"backcountry",name:"Back Country Radio",genre:"Country",desc:"Country",c:"#b5651d",songs:`David Allan Coe|Need a Little Time Off for Bad Behavior
+George Jones & Johnny Paycheck|You Can Have Her
+George Strait|The Fireman
+Glen Campbell|Rhinestone Cowboy
+Hank Williams, Jr.|A Country Boy Can Survive
+Hank Williams, Jr.|I've Been Down
+Hank Williams, Jr. & Waylon Jennings|The Conversation
+Jerry Reed|When You're Hot, You're Hot
+Jessi Colter|Is There Any Way (You'd Stay Forever)
+Joe Diffie|Pickup Man
+Johnny Paycheck|Someone to Give My Love To
+Loretta Lynn|Don't Come Home A-Drinkin' (With Lovin' on Your Mind)
+Mel McDaniel|Louisiana Saturday Night
+Merle Haggard|Stop The World And Let Me Off
+Morgan Wallen|Last Thing You Need
+Rosanne Cash|Tennessee Flat Top Box
+Tammy Wynette|Talkin' to Myself Again
+The Bellamy Brothers|Let Your Love Flow
+The Judds|Love Is Alive
+The Kentucky Headhunters|Walk Softly on This Heart of Mine
+Tony Joe White|Polk Salad Annie
+Waylon Jennings|Gold Dust Woman
+Waylon Jennings|Thanks to the Cathouse (I'm in the Doghouse with You)
+Waylon Jennings|Waymore's Blues
+Waylon Jennings & Willie Nelson|Just to Satisfy You`},
+{id:"circoloco",name:"Circoloco Records Radio",genre:"Eletrônica",desc:"Eletrônica de pista",c:"#7b61ff",songs:`Aline Umber & Krol|Home Now (feat. Tillmann Ostendarp)*
+Aline Umber, Maxime dB|Coming Back To Life (feat. André Baum)*
+ANOTR|Silver Lines (feat. Emily Warren)
+Black Lounge|Bickering (Max Dean Remix)*
+Carlita & Bakar|Last Night*
+Chloé Caillet & Myd|I Feel Love*
+Chris Stussy|We On This Ride*
+DJ Tennis|Never Look Back (feat. Tomike)*
+Jamback|Positive
+Jimi Jules|Don't Break My Heart*
+Jimi Jules|Turbo Rosso
+Larry Latenight|Addicted*
+Map.ache|ROCKMI
+Michael Bibi|Rhythm of the Night*
+Michael Bibi, KETTAMA & Wu-Tang Clan|Mystery of Raw*
+Mind Against|Let It Go*
+PAWSA|COLLECT THE COMMAS
+PAWSA & Fast Eddie|Body Rock FM*
+Pional|CeeSeeMe*
+Prospa|This Rhythm (feat. RAHH)
+Prospa & Murda Beatz|Baby
+Rampa|The Church (DJ Lag & Palms Trax Remix)*
+Rossi & Demi|Deep n Jvop*
+Seth Troxler|Bootlicker*
+Skream|Floral
+Skream & Jackmaster|The Attention Deficit Track
+The Ghostbusters|Clown`},
+{id:"cocoteo",name:"Cocoteo FM",genre:"Latina",desc:"Latina e reggaeton",c:"#ff6b3d",songs:`Anuel AA|Amanece (feat. Haze)
+Arca|Sandunguea
+Axel Rulay|Si Es Trucho Es Trucho (Remix) (feat. Farruko & El Alfa)
+Bad Bunny|EoO
+Bad Bunny|Otra Noche en Miami
+Bb Trickz|Malvada
+CA7RIEL & Paco Amoroso|Dumbai
+Calle 13|Suave Mix (Blass Remix)
+Chimbala & Omega|Se Me Nota (Agárrame)
+Don Omar|Intocable
+El Alfa, CJ, Chael Produciendo & El Cherry Scom|La Mamá de la Mamá
+Elvis Crespo|Nuestra Canción
+Farruko|Pepas
+FEID|CHORRITO PA LAS ANIMAS
+Fuerza Regida|Suzuki
+Jhayco|X
+Judeline|Besito
+Kali Uchis & Helado Negro|Largate
+KAROL G & Mariah Angeliq|EL MAKINON
+Latin Mafia & Omar Apollo|Hecho para ti
+MJ Nebreda|La Pari
+Myke Towers|Girl
+RaiNao & El Laberinto del Coco|Mariposas en el Estómago
+Rauw Alejandro|Macacoa 2000
+Romeo Santos|Canalla (feat. El Chaval de la Bachata)
+ROSALÍA|CANDY
+Slow Jamz|Sin Dormir
+Tainy & Bad Bunny|Mojabi Ghost
+Tokischa & Bulin 47|CELOS
+Young Miko|Ni Le Cabe`},
+{id:"dirtysouth",name:"Dirty South Classics",genre:"Hip-hop",desc:"Rap do sul dos EUA",c:"#c2410c",songs:`2 Chainz|No Lie (feat. Drake)
+2Pac|Still Ballin' (Nitty Remix) (feat. Trick Daddy)
+B.G.|Bling Bling (feat. Hot Boys & Big Tymers)
+Big Tymers, Juvenile & Lil Wayne|#1 Stunna
+Birdman|Pop Bottles (feat. Lil Wayne)
+Brisco|Bitch I'm Me
+Chingy|Holidae In (feat. Ludacris & Snoop Dogg)
+Choppa Style|Choppa Style (feat. Master P)
+Crime Mob|Knuck If You Buck (feat. Lil Scrappy)
+David Banner|Like a Pimp (feat. Lil' Flip)
+Dem Franchize Boyz|White Tee
+DJ Khaled|Born N Raised (feat. Trick Daddy, Rick Ross & Pitbull)
+Gang Starr|Step In The Arena
+Gangsta Boo|Where Dem Dollas At (feat. DJ Paul & Juicy J)
+Geto Boys|Damn It Feels Good to Be a Gangsta
+Gorilla Zoe, Gucci Mane & OJ da Juiceman|HelluvaLife
+Gucci Mane|Freaky Girl
+Gucci Mane|Lemonade
+JAŸ-Z & UGK|Big Pimpin'
+Jeezy & JAŸ-Z|Seen It All
+JT Money|Who Dat (feat. Solé)
+Juvenile|Slow Motion (feat. Soulja Slim)
+Kodak Black|Skrilla
+Lil Jon & the Eastside Boyz|What U Gon' Do (feat. Lil Scrappy)
+Lil Wayne|A Milli
+Mike Jones|Back Then
+Outkast|Player's Ball
+Petey Pablo|Freek-a-Leek
+Rick Ross|Hustlin'
+Rick Ross|Push It
+Shawty Lo|Dey Know
+T.I.|Rubber Band Man
+Three 6 Mafia|Hard Out Here for a Pimp (feat. Paula Campbell)
+Three 6 Mafia|Side 2 Side
+Trick Daddy|I'm a Thug
+Trina|Da Baddest Bitch
+Ying Yang Twins & Trick Daddy|What's Happenin!
+Young Buck|Shorty Wanna Ride
+Young Joc|It's Goin' Down (feat. Nitti)`},
+{id:"emotion",name:"Emotion 98.3",genre:"Rock",desc:"Soft rock",c:"#e879a6",songs:`Ace|How Long
+Air Supply|All Out of Love
+Bruce Hornsby And The Range|The Way It Is
+Captain & Tennille|But I Think It's A Dream
+Carly Simon|Coming Around Again
+Cheap Trick|The Flame
+Chicago|Hard to Say I'm Sorry / Get Away
+Chris Isaak|Lie To Me
+Chris Rea|Fool (If You Think It's Over)
+Cliff Richard|Devil Woman
+Def Leppard|Love Bites
+Double|The Captain of Her Heart
+Dr. Hook|When You're in Love With a Beautiful Woman
+Elton John|I Guess That's Why They Call It The Blues
+Eric Carmen|All By Myself
+Exile|Kiss You All Over
+Gary Wright|Dream Weaver
+Genesis|Tonight, Tonight, Tonight
+George Michael|Father Figure
+Heart|Alone
+Juice Newton|Angel Of The Morning
+Lindsey Buckingham|Trouble
+Patti Labelle & Michael McDonald|On My Own
+Phil Collins|Against All Odds (Take a Look at Me Now)
+Phil Collins|In the Air Tonight
+Robert Plant|In The Mood
+Ronnie Milsap|Stranger In My House
+Roxette|Listen to Your Heart
+Russ Ballard|Voices
+Scritti Politti|Overnite
+Stevie Nicks|Stop Draggin' My Heart Around (feat. Tom Petty and the Heartbreakers)
+The Cars|Drive
+The Doobie Brothers|It Keeps You Runnin'
+The Walker Brothers|No Regrets
+Will to Power|Baby, I Love Your Way / Freebird`},
+{id:"flash",name:"Flash FM",genre:"Pop",desc:"Pop",c:"#ec4899",songs:`Addison Rae|Fame Is a Gun
+Adéla|Ain't in LA
+Aluna & Jayda G|Mine O' Mine
+Ariana Grande|Break Free (feat. Zedd)
+Billie Eilish|LUNCH
+Booty Luv|Shine
+Britney Spears|Gimme More
+Brittany Howard|Prove It To You
+CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.. & Etienne de Crécy|Sexy Magic
+Calvin Harris|Feels (feat. Pharrell Williams, Katy Perry & Big Sean)
+CamelPhat & Elderbrook|Cola
+Camila Cabello|Havana (feat. Young Thug)
+Camila Cabello|Sweet Like Candy
+Carly Rae Jepsen|Run Away With Me
+Chappell Roan|HOT TO GO!
+Charli XCX|Good Ones
+chloe moriondo|oyster
+Ciara|Love Sex Magic (feat. Justin Timberlake)
+Coldplay|Adventure of a Lifetime
+Daft Punk|Around the World
+Disclosure|Jaded
+Doechii & SZA|Persuasive
+Drake|Hold On, We're Going Home (feat. Majid Jordan)
+Dua Lipa|Go Easy
+Dua Lipa|Houdini
+Echosmith|Cool Kids
+Ella Langley|Be Her
+Foster the People|Pumped Up Kicks
+Frank Ocean|Lost
+Garbage|Only Happy When It Rains
+George Michael|Fastlove, Pt. 1
+Goldfrapp|Strict Machine
+Gorillaz|DARE (feat. Shaun Ryder & Roses Gabor)
+Gwen Stefani|Rich Girl (feat. Eve)
+Gwen Stefani|What You Waiting For?
+Jeannie|Mantra
+JENNIE|Power Trip
+Jennifer Paige|Crush
+Jessie Murph & Jelly Roll|Wild Ones
+JISOO|earthquake
+Justice|DVNO
+Justin Bieber|Friends (feat. BloodPop®)
+Justin Bieber|SWEET SPOT (feat. Sexyy Red)
+KATSEYE|Gabriela
+Kele|Tenderoni
+Kelly Rowland|Motivation (feat. Lil Wayne)
+Kenya Grace|Mr. Cool
+Kevin Lyttle|Turn Me On
+Kodak Black|Skrilla
+Kylie Minogue|Spinning Around
+La Roux|Bulletproof
+Lana Del Rey|Crazy For You
+LISA|Sawadika
+Lorde|Green Light
+Madonna|Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.)
+Major Lazer, DJ Snake & MØ|Lean On
+Mandy Moore|Candy
+Mariah Carey|Someday
+MGMT|Electric Feel
+Moloko|Forever More
+Morgan Wallen|Last Thing You Need
+Natasha Bedingfield|Unwritten
+Ol' Dirty Bastard & Kelis|Got Your Money
+Olivia Rodrigo|good 4 u
+Phoenix|1901
+PinkPantheress|Illegal
+Prospa|So Hot (feat. Halsey)
+Rihanna|Only Girl (In the World)
+Rina Sawayama|TRDWFE
+Robyn|Show Me Love
+Robyn, CA7RIEL & Paco Amoroso|Blow My Mind (CA7RIEL & Paco Amoroso Version)
+Rose Gray|All Again
+Sam Fender|People Watching
+Santigold|Disparate Youth
+Sia|Cheap Thrills
+Slayyyter|DANCE…
+Tate McRae|Sports Car
+Texas|Inner Smile
+The Black Keys|No Rain, No Flowers
+The Ting Tings|That's Not My Name
+The Weeknd|Wanderlust
+Tove Lo|Blood In Your Eyes
+Tove Lo & SG Lewis|HEAT
+TSHA & Rose Gray|Girls
+U2|Lemon
+Usher|DJ Got Us Fallin' In Love (feat. Pitbull)
+X-Press 2|Lazy (feat. David Byrne)
+Xpansions|Move Your Body
+Zara Larsson|Fast Emotion
+Zara Larsson & PinkPantheress|Midnight Sun (Girls Trip)`},
+{id:"gloriana",name:"Gloriana Blues Radio",genre:"Jazz e blues",desc:"Blues",c:"#2563eb",songs:`Albert Collins|Ice Pick
+B.B. King|Chains and Things
+Big Mama Thornton|Bumble Bee
+Bo Diddley|I'm a Man
+Buddy Guy|Stone Crazy
+Champion Jack Dupree|One Scotch, One Bourbon, One Beer
+Earl Hooker|Blue Guitar
+Ella Fitzgerald|Trouble In Mind
+Freddie King|Yonder Wall
+Howlin' Wolf|Smokestack Lightnin'
+Jimmie Rodgers|That's All Right
+John Lee Hooker|Boogie Chillen'
+John Lee Hooker|Dimples
+Junior Kimbrough|Feels So Good #1
+Keith Richards|Bright Lights, Big City
+Koko Taylor|I Got What It Takes
+Lightnin' Hopkins|Back to New Orleans
+Lightnin' Slim|Hoodoo Blues
+Little Walter & Memphis Minnie|Me and My Chauffeur Blues
+Muddy Waters|Got My Mojo Working
+Sister Rosetta Tharpe, Marie Knight & Sam Price Trio|Didn't It Rain
+Slim Harpo|Baby Scratch My Back
+Sonny Boy Williamson II|Bring It On Home`},
+{id:"honey",name:"Honey FM",genre:"R&B e soul",desc:"R&B e soul dos anos 90 e 2000",c:"#d97706",songs:`112|Dance With Me
+Akon|Locked Up (feat. Styles P)
+Anita Baker|Sweet Love
+Ashford & Simpson|Solid
+Baby Bash|Cyclone (feat. T-Pain)
+Babyface|Whip Appeal
+Barry White|Your Sweetness Is My Weakness
+Blowfly|The Vampire That Ate Miami
+Blu Cantrell|Hit 'Em up Style (Oops!)
+Bobby Brown|Humpin' Around
+Brandy|Baby
+Brandy & Monica|The Boy Is Mine
+Chingy|Pullin' Me Back (feat. Tyrese)
+Color Me Badd|I Adore Mi Amor
+D'Angelo|Lady
+Earth, Wind and Fire|After the Love Has Gone
+Egyptian Lover|I Need A Freak
+Faith Evans|Love Like This
+Gregory Abbott|Shake You Down
+Groove Theory|Tell Me
+Jagged Edge|Where The Party At (feat. Nelly)
+Jeremih|Birthday Sex
+Jodeci|Feenin'
+Jody Watley|Looking For A New Love
+Joe|Ride Wit U (feat. G-Unit)
+Keith Sweat|Twisted
+Kleeer|Intimate Connection
+LeVert|Casanova
+Loose Ends|Slow Down
+Mariah Carey|Get Your Number (feat. Jermaine Dupri)
+Mariah Carey|Vision of Love
+Mary J. Blige|My Life
+Midnight Star|Slow Jam
+Montell Jordan|Get It On Tonite
+Next|Too Close
+Parliament|Handcuffs
+Portrait|Here We Go Again!
+Pretty Ricky|On the Hotline
+Rick James|She Blew My Mind (69 Times)
+Rose Royce|Love Don't Live Here Anymore
+Silk|Freak Me
+Sounds of Blackness|Optimistic
+T-Pain|Buy U a Drank (Shawty Snappin') (feat. Yung Joc)
+T-Pain|I'm N Luv (Wit a Stripper) (feat. Mike Jones)
+TLC|Creep
+TLC|What About Your Friends
+Toni Braxton|Hit The Freeway (feat. Loon)
+Toni Braxton|You're Makin' Me High
+Tony! Toni! Toné!|Feels Good
+Total|Can't You See (feat. The Notorious B.I.G.)
+Usher|Bad Girl
+Wayne Wonder|No Letting Go
+Zhané|Hey Mr. D.J.`},
+{id:"liquid",name:"Honey FM · Liquid City",genre:"R&B e soul",desc:"Programa de Liquid Wilson na Honey FM",c:"#f59e0b",segment:true,songs:`Liquid Wilson|Come In Liquid City (Theme Song)*
+Liquid Wilson|Finger Bang My Heart*
+Liquid Wilson|Girl In Gloriana*
+Liquid Wilson|Liquids Words of Wisdom*
+Liquid Wilson|Oochie Coochie Man*
+Liquid Wilson|Sex Specs*
+Liquid Wilson|Sexification*
+Liquid Wilson|Titties For Liquid*`},
+{id:"kaleidoscope",name:"Kaleidoscope FM",genre:"Mundo",desc:"Pop e dance internacional",c:"#14b8a6",songs:`Alim Qasimov & Fargana Qasimova|Say It Right
+Alkistis Protopsalti|Ola Afta Pou Fovamai
+Brazil|Tvoj Svijet
+Don Melody Club|T' Materiaal
+Fadoul|Al Zman Saib
+George Lam|Gan Ai Gan Zuo
+Heinz Rudolf Kunze|Lola
+Kumbia Queers|Kumbia Dark
+Laibach|Geburt einer Nation
+Marianne Rosenberg|Herz aus Glas
+Mexican Institute of Sound|Sinfonía Agridulce
+Mona Carita|Gloria
+Phuong Thanh|Chia Tay Trong Mua
+Rolf Bergström & Pyhimykset|Rokkibaby
+Ron|Hai capito o no?
+Sylvie Vartan|Danse ta vie
+Touré Kunda|Nobel
+Trevor M. Simpson & Hi Lo Singers|Stupid Girl
+Wim Damri|Ies Manziel`},
+{id:"jazz",name:"Leonida Jazz Radio",genre:"Jazz e blues",desc:"Jazz e fusion",c:"#0ea5e9",songs:`Azymuth|Águia não come mosca
+BADBADNOTGOOD & Randy Brecker|Blowin' Smoke
+Billy Cobham|Crosswind
+Bob James|Night Crawler
+Bob James & David Sanborn|Maputo
+Casiopea|Time Limit
+Dave Grusin|Friends and Strangers
+Dave Grusin|Modaji
+David Sanborn|Breaking Point
+DOMi & JD BECK|WHATUP
+Donny Hathaway|Valdez in the Country
+Euge Groove|Mr. Groove
+Fuse One|Silk
+Grover Washington Jr.|Mister Magic
+Herb Alpert|Rotation
+Joe Armon-Jones|Hotel Alphonso
+Kaidi Tatham|Stro Kyat (feat. Stro Elliot)
+Kokoroko|Tojo
+Marcus Miller|Power
+Miles Davis|Mystery
+Moses Boyd|Rye Lane Shuffle
+Moses Yoofee Trio|WHIP.wav
+Najee|Betcha Don't Know
+Placebo|Humpty Dumpty
+Return to Forever|Sorceress
+Ronnie Laws|Always There
+Stanley Clarke|Overtown Lights (feat. Yussef Dayes & Robert Glasper)
+Stanley Clarke|School Days
+Stanley Clarke & George Duke|Wild Dog
+The Brecker Brothers|Funky Sea, Funky Dew
+The Brecker Brothers|Scrunch
+The Kount & CARRTOONS|On My Way
+Thundercat|Fleer Ultra
+Tom Browne|Forever More
+Venna, Yussef Dayes, Marco Bernardis & Rocco Palladino|Sicily' Box
+Weather Report|Birdland`},
+{id:"laola",name:"Radio La Ola",genre:"Latina",desc:"Salsa e clássicos latinos",c:"#f97316",songs:`Albita Rodríguez & Willy Chirino|Que Viva Chango
+Banda Blanca|Sopa de Caracol (Original Caribe Mix)
+Benny Moré|Que Bueno Baila Usted
+Cachao|Descarga Cubana
+Celia Cruz|Bemba Colorá
+Celia Cruz, Justo Betancourt, Johnny Pacheco & Papo Lucca|Besito de coco
+Charlie Palmieri|La Hija De Lola
+Cheo Feliciano|Anacaona
+El Gran Combo de Puerto Rico|Brujeria
+El Gran Combo de Puerto Rico|No Hay Cama Pa' Tanta Gente
+Frankie Ruiz|Tú Con Él
+Gloria Estefan|Mi Tierra
+Hansel y Raúl|Kuku-Cha Ku-Cha
+Héctor Lavoe|Periódico de Ayer
+Joe Arroyo y La Verdad|Rebelión (No Le Pegue a la Negra)
+José Luis Rodríguez|Pavo Real
+Jossie Esteban & La Patrulla 15|El Tigueron
+Orquesta Harlow, Larry Harlow & Junior Gonzalez|La Cartera
+Oscar D'León|Llorarás
+Pete "El Conde" Rodríguez|Catalina la O
+Roberto Torres|Caballo Viejo
+Rubén Blades & Willie Colón|Ligia Elena
+Wilfrido Vargas|Abusadora
+Willie Colón & Rubén Blades|Pedro Navaja
+Willy Chirino|Soy Guajiro`},
+{id:"onu",name:"Radio On-U",genre:"Reggae",desc:"Reggae e dub",c:"#16a34a",songs:`Adrian Sherwood|Dub Inspector
+Augustus Pablo|Ras Menilik Congo - Harp
+Carroll Thompson|I'm So Sorry
+Creation Rebel|Frontline Dub
+Freddie McGregor|Big Ship
+Gregory Isaacs|Mr. Cop
+Horace Andy|Skylarking
+Janet Kay|Silly Games
+Jennifer Lara|I Am In Love
+Ken Boothe|Everything I Own
+King Jammy|Under Me Sleng Teng Version
+Lee Perry & The Upsetters|Black Panta
+Louisa Mark|Caught You in a Lie
+Susan Cadogan|Hurt So Good
+The Aggrovators, Linval Thompson, Bunny Lee & Prince Fatty|Jah Jah Dub The Conqueror
+The Revolutionaries|Ragnampaiza Version`},
+{id:"stockyard",name:"Stockyard FM",genre:"Eletrônica",desc:"Indie, eletrônico e pop",c:"#8b5cf6",songs:`!!!|All U Writers
+!!!|Off the Grid (feat. Meah Pace)
+Alex Frankel|Playa Rosa Theme
+ANOTR|Paradise
+Caribou|Never Come Back
+CMD/CTRL|No Stress
+Digitalism|Space Invaders
+Elderbrook & Bob Moses|Inner Light
+Favored Nations|There Is Only Us
+Fcukers|Only One
+Fischerspooner|Emerge
+Fred Jesse|Bring Me Down
+GENER8ION & Yung Lean|STORM I
+HEALTH|NIGHTMARE
+Holy Ghost!|Soon
+Hot Chip|Hungry Child
+Justice & Tame Impala|One Night/All Night
+Justice|Afterimage (feat. RIMON)
+Kitty Ca$h, Thundercat & James Fauntleroy|Time Machine
+LCD Soundsystem|North American Scum
+Måneskin|I WANNA BE YOUR SLAVE
+Mount Kimbie|Monroe
+Nation of Language|Across That Fine Line
+Neil Frances|You Move Me
+Overmono|Good Lies
+Overmono & Kindora|Even Angels Ghost
+PinkPantheress|Illegal
+Psychic Mirrors|French Dip
+Róisín Murphy|Overpowered
+Shygirl, Empress Of & Kingdom|4eva
+Slayyyter|internet $tar*
+The Dare|Interesting
+Tommy Richman|MILLION DOLLAR BABY
+underscores|Do It
+Wet Leg & The Dare|mangetout (The Dare Remix)
+WhoMadeWho & Rampa|Abu Simbel
+Zimmer90|What Love Is`},
+{id:"symphony",name:"Symphony FM",genre:"Clássica",desc:"Música clássica",c:"#a16207",songs:`Claude Debussy|Nocturnes, L. 91: II. Fêtes
+Dmitri Shostakovich|Symphony No. 5 in D Minor
+Franz Liszt|Les Préludes
+Franz Liszt|Les preludes, S. 97
+Franz Schubert|Erlkönig, Op. 1, D. 328
+George Frideric Handel|Messiah
+Gustav Mahler|Symphony No. 6: Allegro energico
+Jean Sibelius|Symphony No. 5 in E-Flat Major
+Jean Sibelius|Symphony No. 5: III. Allegro molto
+Johann Sebastian Bach|Mass in B Minor
+Johannes Brahms|Symphony No. 3 in F Major
+Leoš Janáček|Sinfonietta JW V1.18: V. Allegro
+Ludwig van Beethoven|Symphony No. 7 in A Major
+Maurice Ravel|La valse, M. 72
+Pjotr Iljitsch Tschaikowski|Symphony No. 5 in E Minor
+Sergei Prokofiev|Piano Concerto No. 2
+Sergej Prokofiev|Piano Concerto No. 2 in G Minor
+Witold Lutosławski|Concerto for Orchestra
+Wolfgang Amadeus Mozart|Sinfonia concertante for Violin and Viola in E-Flat Major`},
+{id:"chamber",name:"The Chamber 106.6",genre:"Rock",desc:"Heavy metal",c:"#dc2626",songs:`Anthrax|I Am the Law
+Black Sabbath|I
+Dio|We Rock
+Exodus|Bonded by Blood
+Flotsam and Jetsam|Hammerhead
+Iron Maiden|The Trooper
+Judas Priest|Freewheel Burning
+Linkin Park|In The End
+Mastodon|Blood and Thunder
+Megadeth|Symphony of Destruction
+Metallica|Battery
+Metallica|Master of Puppets
+Metallica|Seek & Destroy
+Overkill|Rotten to the Core
+Pantera|I'm Broken
+Power Trip|Mutual Death Warrant*
+Sepultura|Territory
+Slayer|Payback
+Slayer|Raining Blood
+System of a Down|Sugar
+Testament|Over the Wall
+Tool|Sober
+Venom|Countess Bathory
+Voivod|Panorama`},
+{id:"sniper",name:"The Sniper of La Perle",genre:"Mundo",desc:"Música haitiana e caribenha",c:"#0891b2",songs:`5Lan|Kanpe devan'm (feat. TonyMix)
+Alan Cavé|Chokola
+Barikad Crew|Ou Paka Gangster
+Billy Blue|Fresh From Head To Toe
+Black Dada|Imma Zoe
+Carimi|Are You Ready
+DJ Platinum D|Ou Pa Ka Fè Sa
+Djakout|La Familia
+Emeline Michel|Flanm
+John Wicks|Haiti (feat. Kodak Black)
+King Posse|Koul Non
+Kodak Black|300 Blackout
+Kodak Black|Haitian Scarface
+Kodak Black & Michaël Brun|Tèt Kale Bobis
+Michaël Brun, J Balvin, SAINt JHN, Charly Black & J Perry|Jessica
+Naïka|6:45
+R Dydy|Magic Gouyad #6
+Roody Roodboy|Tranble
+Top Adlerman|Ville
+T-Vice|Tu Me Touches
+Wyclef Jean|Guantanamera (feat. Ms. Lauryn Hill, Celia Cruz & Jeni Fujita)
+Zenglen|Child Support`},
+{id:"vault",name:"The Vault Radio",genre:"Eletrônica",desc:"Techno e house underground",c:"#6366f1",songs:`Adana Twins|My Computer (feat. Glowal)
+Âme|Rej
+Argoman|Chimicalissimo
+Barry Can't Swim|Return to Bhibo*
+Bob Moses|Nothing But You (DJ Tennis Remix)
+Cajmere|Brighter Days (Marco Lys Remix) (feat. Dajae)
+Daphni|Ye Ye
+DJ Koze|XTC
+Dom Dolla & Solomun|Damn
+Four Tet|Baby (Tony Romera Remix)
+Jaden Thompson & Rampa|Personal (feat. Nafe Smallz)
+Jimi Jules & Black Coffee|Trippy Yeah
+Junior Jack, Tube & Berger|E Samba 2018
+KETTAMA & CHRIS STASSY|Don't Play Around*
+Lana Del Rey|West Coast (Solomun Remix)
+Michael Bibi & KinAhau|Different Side (feat. Audio Bullys)
+Notre Dame|Yumi
+PAWSA|PICK UP THE PHONE (feat. Nate Dogg)
+Pryda|Armed
+Real Dimez|FTH (PAWSA Remix)*
+Renato Cohen|Bismuth
+Róisín Murphy|Simulation (Mano Le Tough Remix)
+SG Lewis & DJ Seinfeld|Simple Times
+Skream & FLETCH|Lost Without You`},
+{id:"wipe",name:"The Wipe",genre:"Conversa",desc:"Histórias locais de Leonida",c:"#64748b",talk:true,songs:``},
+{id:"vrock",name:"V-Rock",genre:"Rock",desc:"Rock clássico",c:"#b91c1c",songs:`38 Special|Rockin' Into The Night
+AC/DC|Sin City
+Aerosmith|Livin' On The Edge
+April Wine|Roller
+Bad Company|Rock 'N' Roll Fantasy
+Billy Squier|Everybody Wants You
+Blue Öyster Cult|Shooting Shark
+Bob Seger|Shakedown
+Bon Jovi|Runaway
+Christopher Cross|Ride Like the Wind
+David Lee Roth|Just Like Paradise
+Def Leppard|Comin' Under Fire
+Def Leppard|Pour Some Sugar On Me
+Dire Straits|Money For Nothing
+Eddie Money|Take Me Home Tonight
+Eric Clapton|Bad Love
+Eric Clapton|Cocaine
+Fleetwood Mac|Big Love
+Foreigner|Urgent
+Gerry Rafferty|Get It Right Next Time
+Gerry Rafferty|Right Down the Line
+Gino Vannelli|Black Cars
+Harry Nilsson|Jump into the Fire
+Huey Lewis & The News|I Want a New Drug
+Jane's Addiction|Had a Dad
+Jay Ferguson|Thunder Island
+Jefferson Starship|Find Your Way Back
+John Mellencamp|Jack & Diane
+John Parr|Naughty Naughty
+Kenny Loggins|Heart To Heart
+Kiss|Sure Know Something
+Lindsey Buckingham|Go Insane
+Loverboy|Lovin' Every Minute of It
+Michael McDonald|I Gotta Try
+Mötley Crüe|Dr. Feelgood
+Pete Townshend|Let My Love Open The Door
+Poison|Nothin' But A Good Time
+Queen|Hammer To Fall
+Red Rider|Lunatic Fringe
+REO Speedwagon|Take It On the Run
+Stephen Stills|Love the One You're With
+Stephen Stills|Stranger
+Steve Winwood|Freedom Overspill
+Stevie Nicks|For What It's Worth
+Stevie Nicks|Rooms on Fire
+Styx|Too Much Time On My Hands
+The Clash|Rock The Casbah
+The Doobie Brothers|Takin' It to the Streets
+The Kinks|Living On A Thin Line
+The Police|Driven To Tears
+The Rolling Stones|Emotional Rescue
+The Romantics|Talking In Your Sleep
+The Steve Miller Band|Take The Money And Run
+The Who|Bargain
+Tina Turner|Better Be Good to Me
+Todd Rundgren|I Saw the Light
+Tom Petty|Between Two Worlds
+Tom Petty|Dogs on the Run
+Tom Petty|Love Is A Long Road
+Tom Petty|The Damage You've Done
+Tom Petty|The Wild One, Forever
+Tom Petty|Wildflowers
+Tom Petty|You Wreck Me
+Toto|Georgy Porgy
+U2|The Unforgettable Fire
+Van Halen|Panama
+Warrant|Cherry Pie
+Warren Zevon|Lawyers, Guns and Money
+Whitesnake|Give Me All Your Love
+Yes|Rhythm of Love
+ZZ Top|Got Me Under Pressure`},
+{id:"vicecity",name:"Vice City FM",genre:"Pop",desc:"Pop e clássicos dos anos 80",c:"#db2777",songs:`A Flock Of Seagulls|Wishing (If I Had a Photograph of You)
+ABC|Vanity Kills
+Alexander O'Neal|Fake
+Belouis Some|Imagination
+Big Audio Dynamite|E = MC2
+Billy Idol|Flesh For Fantasy
+Billy Ocean|Loverboy
+Blancmange|Don't Tell Me
+Bryan Ferry|Kiss and Tell
+Change|Searching
+China Crisis|Working With Fire And Steel
+Culture Club|Miss Me Blind
+Curiosity Killed The Cat|Name and Number
+Daryl Hall & John Oates|Crime Pays
+Depeche Mode|People Are People
+Donna Summer|She Works Hard For The Money
+Donna Summer|State of Independence
+Echo & the Bunnymen|Lips Like Sugar
+Elton John|Kiss The Bride
+Erasure|Sometimes
+Feargal Sharkey|A Good Heart
+Fine Young Cannibals|Good Thing
+Fox The Fox|Precious Little Diamond
+Genesis|Land Of Confusion
+Howard Jones|Things Can Only Get Better
+Information Society|What's On Your Mind (Pure Energy)
+Jellybean|Who Found Who (feat. Elisa Fiorillo)
+Jermaine Stewart|We Don't Have To Take Our Clothes Off
+Joe Jackson|Steppin' Out
+Johnny Hates Jazz|Shattered Dreams
+Kano|Another Life
+Kenny Loggins|I'm Alright
+Laid Back|Bakerman
+Laid Back|White Horse
+Lionel Richie|All Night Long (All Night)
+Lionel Richie|Dancing On The Ceiling
+Living In A Box|Blow the House Down
+Matthew Wilder|Break My Stride
+Miami Sound Machine|Dr. Beat
+Missing Persons|Words
+Naked Eyes|When The Lights Go Out
+New Order|Thieves Like Us
+Orchestral Manoeuvres in the Dark|If You Leave
+Prefab Sprout|Cars and Girls
+Propaganda|Duel (Bittersweet) The Third Side Face To Face
+Red 7|Heartbeat
+Robert Palmer|I Didn't Mean To Turn You On
+Rod Stewart|Infatuation
+Simple Minds|Alive and Kicking
+Simple Minds|Love Song
+Simply Red|Money's Too Tight (To Mention)
+Stanley Clarke & George Duke|Winners
+Steve Winwood|Valerie
+Stevie Nicks|Wild Heart
+Sting|If You Love Somebody Set Them Free
+Talk Talk|Talk Talk
+Tears For Fears|Head Over Heels
+The Cars|You Might Think
+The Cure|Just Like Heaven
+The Flirts|Passion
+The Motels|Suddenly Last Summer
+The Pointer Sisters|Hot Together
+The Pointer Sisters|Neutron Dance
+The Police|Walking On The Moon
+The Sisters Of Mercy|Lucretia My Reflection
+The The|This Is the Day
+The Thompson Twins|Love On Your Side
+Tina Turner|Steamy Windows
+Tina Turner|We Don't Need Another Hero (Thunderdome)
+Wang Chung|Everybody Have Fun Tonight
+Wax|Bridge To Your Heart`},
+{id:"vcrap",name:"Vice City Rap Radio",genre:"Hip-hop",desc:"Hip-hop atual",c:"#ea580c",songs:`21 Savage|Cookin*
+310babii|Soak City (feat. Mustard, Tyga, Blueface, OhGeesy & BlueBucksClan)
+A Boogie Wit da Hoodie|Dance With Me (feat. elkan)
+A$AP Rocky|FLACKITO JODYE (feat. Tokischa)
+ATL Jacob|I'm A Monster
+Baby Bash|Cyclone (feat. T-Pain)
+Belly Gang Kushington|Friend Do Remix (feat. YKNiece)
+Bodega Flee|Dale (feat. Chucky73 & DGLO73)
+Boosie Badazz|Wipe Me Down (Remix) (feat. Foxx, Webbie & Lil Boosie)
+BossMan Dlow|Left Wrist
+BossMan Dlow|Mr. Pot Scraper
+BossMan Dlow|Shake Dat Ass (Twerk Song)
+BunnaB|Go Go Go
+Cardi B|Don't Chart
+Cardi B|Outside
+Cardi B|Up
+Central Cee|Rock N Roll*
+Central Cee & Lil Baby|BAND4BAND
+Chief Keef|Faneto
+Coi Leray|Players
+Denzel Curry|FLA Flow (feat. 454)*
+DJ Khaled|BILLS PAID (feat. Latto & City Girls)
+Don Toliver|TF?
+Drake|NOKIA
+Drake|Nonstop
+Famous Sally & YB|Wassup Gway
+French Montana & Swae Lee|Unforgettable
+Future|712PM
+Future|Xanny Family
+Future & Metro Boomin|Fried (She a Vibe)
+Future & Young Thug|All da Smoke
+Future, Metro Boomin, Travis Scott & Playboi Carti|Type Shit
+GloRilla|TGIF
+GloRilla & Sexyy Red|WHATCHU KNOW ABOUT ME
+Gunna|COUNT UP
+HXG|RCKSTRL!VING (feat. Tana & Quavo)*
+Icewear Vezzo|Back On The Road
+Jeezy|All There (feat. Bankroll Fresh)
+JT|GMA
+Key Glock|DUMMY (Prod. Tay Keith)
+Key Glock & Tay Keith|Maybach Coupe
+Khia|My Neck, My Back (Lick It)
+Kodak Black|No Flockin'
+Kodak Black|Roll in Peace (feat. XXXTENTACION)
+Kodak Black|Skrilla
+Kodak Black|Super Gremlin
+Kodak Black & Don Toliver|Let's Rock
+Latto|50 Bands (feat. Flo Milli)
+Latto|Big Mama (2nd Half Only)
+Latto|Brokey
+Lil Baby & Moneybagg Yo|No Sucker
+Lil Baby, Young Thug & Future|Dum, Dumb, and Dumber
+Lil Uzi Vert|Just Wanna Rock
+Lil Wayne, Drake & Future|Love Me
+Liro 100|Bitcoin
+Lomiiel|PA QUE LO BAILES (BAILALO ROCKY)
+Meek Mill|Dreams and Nightmares
+Migos|Bad and Boujee (feat. Lil Uzi Vert)
+Migos|T-Shirt
+Moreno ITF|ROBOCOP
+Mustard|One of Them Ones (feat. Quavo & Rob49)
+Nemzzz|GASS (feat. Travis Scott)
+Offset|I Just Came to Pop It*
+Playboi Carti|AHH YEA
+PLUTO & YKNIECE|WHIM WHAMIEE
+Pooh Shiesty|7.62 God
+Pooh Shiesty|Got Dat*
+Pop Smoke|Dior
+Real Boston Richey|Help Me
+Rick Ross|B.M.F. (Blowin' Money Fast) (feat. Styles P)
+Rick Ross|Hustlin'
+RushDee, ATL Jacob & Big Boss Vette|Boss Shit
+Sexyy Red|Hoochie Coochie
+Sexyy Red|SkeeYee
+Sexyy Red & Tay Keith|Pound Town
+Sheck Wes|Mo Bamba
+SoFaygo|CASHOUT*
+Soulja Boy & French Montana|She Make It Clap (Remix)
+Stevie J|OFF MY CHEST
+Tee Grizzley|IKYFL
+Travis Scott|RHYNO
+Travis Scott|SICKO MODE
+Travis Scott & Playboi Carti|FE!N
+Travis Scott & SoFaygo|CONTEST
+Trick Daddy|Can't Fuck wit Me
+Waka Flocka Flame|O Let's Do It (feat. Cap)
+Yo Gotti & Nicki Minaj|Rake It Up
+Young Nudy|Don Da Da*
+Young Thug|Digits
+Young Thug|WAKIN UP FLEX
+Yung Lean|That's It (feat. Future & Metro Boomin)
+Zoey Dollaz|Blow a Check`},
+{id:"wktt",name:"WKTT",genre:"Conversa",desc:"Sátiras policiais e sociais",c:"#475569",talk:true,songs:``},
+{id:"worldwide",name:"Worldwide FM",genre:"Mundo",desc:"House, jazz e worldbeat",c:"#059669",songs:`4hero|Star Chasers
+Alewya|Maktoub
+Atmos Blaq|Skhaftin' Saka Fonque
+Bobby Caldwell|What You Won't Do for Love
+Champion, BAKEY & Jamakabi|International Man
+Change|Hold Tight
+Chaz Jankel|Glad To Know You (Todd Terje Re-Edit)
+Cloud One|Atmosphere Strut
+Cristina Camargo|Moral Tem Hora (Ray Mang Edit)
+D'Angelo|Kamikazi*
+Digable Planets|Rebirth of Slick (Cool Like Dat)
+DONGURIZU|Yoppa Ratta
+Elements Of Life|Love From The Sun (Louie Vega's We Out Here Edit) (feat. Rahsaan Patterson & Cindy Mizelle)
+Facta|SLoPE VIP (feat. Warrior Queen & Killa P)
+fejao & Samtheman|Brasil da Capoeira
+Floating Points|Del Oro
+Food Courts|If There Are Health Food Stores, Then What Is Everything Else
+Garfield Fleming|Don't Send Me Away
+Gilles Peterson's Havana Cultura Band|Think Twice (4hero Remix) (feat. Danay & Carina)
+IZCO|Japan Greatly (feat. Reek0 & S.I)
+Jan Hammer Group|Don't You Know
+Jamiroquai|Smile
+Jazztronik|SAMURAI (Samba House Remix)
+Jesse Johnson & DāM-FunK|Stone Kold Krazy Luuv
+Kassa Overall|REBIRTH OF SLICK (COOL LIKE DAT)
+Klash & Brown|Yu Done Know (Jingle)
+Lil Simz & Obongjayar|Lion
+Luis Antonio Diaz y Su Sol Banda|Qué es lo que Hare para Amarte
+Mala & Magugu|MILITANT DON
+Moses Ideka & phil|Do It For You
+Mystery Tiime|Thank You Deeply
+Narasimha|Fanga
+Omar Apollo|NO ME BUSQUES
+Queen Yahna|Ain't It Time
+Roberta Flack|The First Time Ever I Saw Your Face
+Roy Ayers, Thundercat & Om'Mas Keith|McDonalds Drug Money*
+Rupa|Aaj Shanibar
+Srirajah Sound System|Si Phan Don Lovers Rock (feat. Molam Inteng Keawbuala)
+Teena Marie|I'm a Sucker For Your Love
+The Crusaders|Free As The Wind
+ZENA|MY LOVE YOUR LOVE`},
+{id:"extras",name:"Músicas adicionais",genre:"Extras",desc:"Faixas do jogo fora das rádios",c:"#94a3b8",extra:true,songs:`Real Dimez|Cooties*
+Real Dimez|Cooties (Remix) (feat. Sexyy Red)*
+Real Dimez|FTH*
+Real Dimez|Money Don't Lie*
+Real Dimez|Vibin' With The Dimez*
+DWNPLY|Bulletproof Ski Mask (feat. Real Dimez)*
+DWNPLY|Pax*
+DWNPLY|Politik*
+100 Gecs|Sensimilla*
+Carly Rae Jepsen|Run Away With Me (Overmono Pegassi Mix)
+Diplo & MAG|Come Down To Vice City
+Force M.D.'s|Itchin' for a Scratch
+Jimmy Spicer|The Bubble Bunch
+Korn|Freak on a Leash
+Linkin Park|In the End
+Pyotr Ilyich Tchaikovsky|Piano Concerto No. 1 in B-Flat Minor, Op. 23, TH 55: I. Allegro non troppo e molto maestoso - Allegro con spirito
+Samuel Barber|Adagio for Strings, Op. 11
+Taylor Felt|Secret
+The Dubliners|The Auld Triangle
+Tokischa|DROGA DE DISEÑADOR (Honey Dijon Remix)
+Travis Scott|Burn This Shit Down*
+War|Low Rider`}
+];
+
+const GENRE_ORDER=["Hip-hop","Pop","Rock","Eletrônica","R&B e soul","Latina","Jazz e blues","Country","Reggae","Africana","Mundo","Clássica","Conversa","Extras"];
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,"'").toLowerCase();
+const pretty=s=>s.replace(/'/g,"’").replace(/"([^"]*)"/g,"“$1”");
+const esc=s=>s.replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+const byId={};
+const SONGS=[];
+S.forEach(st=>{
+  byId[st.id]=st;
+  st.list=st.songs.split("\n").filter(Boolean).map(line=>{
+    let isNew=line.endsWith("*"); if(isNew) line=line.slice(0,-1);
+    const i=line.indexOf("|");
+    const s={artist:line.slice(0,i).trim(),title:line.slice(i+1).trim(),isNew,st:st.id};
+    s.key=norm(s.artist+"|"+s.title.replace(/\s+/g," "));
+    s.hay=norm(s.artist+" "+s.title);
+    SONGS.push(s); return s;
+  });
+});
+// Músicas em várias rádios
+const where={};
+SONGS.forEach(s=>{(where[s.key]=where[s.key]||new Set()).add(s.st)});
+
+const state={q:"",genre:null,station:null,onlyNew:false,onlyFav:false,view:"radio",pick:null};
+let FAV=new Set();
+try{FAV=new Set(JSON.parse(localStorage.getItem("gta6fav")||"[]"))}catch(e){}
+function saveFav(){try{localStorage.setItem("gta6fav",JSON.stringify([...FAV]))}catch(e){}}
+const ROOT_URL=new URL(window.ROOT||"./",location.href).href; // raiz do site (as páginas por rádio ficam em /<id>/)
+const DEFAULT_TITLE=document.title;
+const fromHash=()=>{const h=location.hash.slice(1);state.station=byId[h]?h:(byId[window.PRESET]?window.PRESET:null)};
+fromHash();
+const $=id=>document.getElementById(id);
+
+// Stats
+const realStations=S.filter(s=>!s.segment&&!s.extra);
+const newCount=SONGS.filter(s=>s.isNew).length;
+const artists=new Set(SONGS.map(s=>norm(s.artist)));
+$("stats").innerHTML=`<div><b>${realStations.length}</b><span>rádios no dial</span></div><div><b>${SONGS.length}</b><span>faixas listadas</span></div><div><b>${newCount}</b><span>inéditas ★</span></div><div><b>${artists.size}</b><span>artistas e parcerias</span></div>`;
+
+// Genre chips
+function renderGenres(){
+  const counts={};
+  S.forEach(s=>counts[s.genre]=(counts[s.genre]||0)+1);
+  $("genres").innerHTML=`<button class="g" data-g="" aria-pressed="${!state.genre}">Todos os gêneros</button>`+
+    GENRE_ORDER.filter(g=>counts[g]).map(g=>`<button class="g" data-g="${esc(g)}" aria-pressed="${state.genre===g}">${esc(g)}<small>${counts[g]}</small></button>`).join("");
+}
+$("genres").addEventListener("click",e=>{
+  const b=e.target.closest(".g"); if(!b) return;
+  state.genre=b.dataset.g||null;
+  if(state.station&&byId[state.station].genre!==state.genre&&state.genre) state.station=null;
+  update();
+});
+
+// Dial
+function renderDial(){
+  const list=S.filter(s=>!state.genre||s.genre===state.genre);
+  $("dial").innerHTML=`<button class="st all" style="--c:var(--accent)" data-s="" aria-pressed="${!state.station}"><span class="n">Todas</span><span class="k">${list.length} no filtro</span></button>`+
+    list.map(s=>{
+      const n=matchCount(s);
+      const label=s.talk?"conversa":`${s.list.length}`;
+      return `<button class="st${(state.q||state.onlyNew)&&!s.talk&&n===0?" dim":""}" style="--c:${s.c}" data-s="${s.id}" aria-pressed="${state.station===s.id}" title="${esc(s.name)}: ${esc(s.desc)}"><span class="q">${label}</span><span class="n">${esc(s.name)}</span><span class="k">${esc(s.desc)}</span></button>`;
+    }).join("");
+}
+$("dial").addEventListener("click",e=>{
+  const b=e.target.closest(".st"); if(!b) return;
+  const id=b.dataset.s||null;
+  state.station=state.station===id?null:id;
+  update(); window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});
+});
+
+function matches(s){
+  if(state.onlyNew&&!s.isNew) return false;
+  if(state.onlyFav&&!FAV.has(s.key)) return false;
+  if(state.q){const terms=norm(state.q).split(/\s+/).filter(Boolean); return terms.every(t=>s.hay.includes(t));}
+  return true;
+}
+function matchCount(st){return st.list.filter(matches).length}
+
+function hl(text){
+  const p=pretty(text);
+  if(!state.q) return esc(p);
+  const terms=norm(state.q).split(/\s+/).filter(Boolean);
+  const n=norm(p).replace(/'/g,"’");
+  const marks=new Array(p.length).fill(false);
+  terms.forEach(t=>{const tt=t.replace(/'/g,"’");let i=n.indexOf(tt);while(i>-1){for(let k=i;k<i+tt.length;k++)marks[k]=true;i=n.indexOf(tt,i+1);}});
+  let out="",open=false;
+  for(let i=0;i<p.length;i++){
+    if(marks[i]&&!open){out+="<mark>";open=true}
+    if(!marks[i]&&open){out+="</mark>";open=false}
+    out+=esc(p[i]);
+  }
+  return out+(open?"</mark>":"");
+}
+
+function hashStr(s){let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))|0;return Math.abs(h)}
+function initials(a){
+  const w=a.replace(/^the\s+/i,"").split(/[\s,&]+/).map(x=>x.replace(/[^\p{L}\p{N}!$]/gu,"")).filter(Boolean);
+  if(!w.length) return "♪";
+  return (w.length===1?w[0].slice(0,2):w[0][0]+w[1][0]).toUpperCase();
+}
+/* ---------- Capas (Deezer, com iTunes de reserva) ---------- */
+const COVER_KEY="gta6covers";
+let COV={};try{COV=JSON.parse(localStorage.getItem(COVER_KEY)||"{}")}catch(e){}
+let covSaveT;
+/* covers.json: capas pré-geradas, iguais para todos os visitantes (tem prioridade sobre o cache local) */
+let SHARED=null;
+const known=k=>k in COV||(SHARED&&k in SHARED);
+fetch(ROOT_URL+"covers.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{
+  SHARED=d||{};
+  document.querySelectorAll(".cover[data-k]").forEach(c=>{const u=SHARED[c.dataset.k];if(u&&!c.querySelector("img"))addImg(c,u)});
+  pump();
+});
+function addImg(c,url){const i=new Image();i.alt="";i.onerror=()=>i.remove();i.src=url;c.appendChild(i)}
+function saveCov(){clearTimeout(covSaveT);covSaveT=setTimeout(()=>{try{localStorage.setItem(COVER_KEY,JSON.stringify(COV))}catch(e){}},600)}
+function cover(s){
+  const st=byId[s.st],h=hashStr(s.artist);
+  const c2=`hsl(${h%360} 70% 42%)`;
+  const url=(SHARED&&SHARED[s.key])||COV[s.key];
+  const img=url?`<img src="${esc(url)}" alt="" loading="lazy" onerror="this.remove()">`:"";
+  const on=pvKey===s.key;
+  return `<button class="cover${on&&!audio.paused?" playing":""}" data-k="${esc(s.key)}" data-a="${esc(s.artist)}" data-t="${esc(s.title)}" style="--c:${st.c};--c2:${c2};--ang:${(h%4)*45+100}deg" aria-label="${on&&!audio.paused?"Pausar":"Tocar"} prévia de ${esc(s.title)}" title="Prévia de 30 s">${esc(initials(s.artist))}${img}<span class="pvi" aria-hidden="true"><svg class="pl" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span class="pvb"></span></button>`;
+}
+let cbN=0;
+function jsonp(url,cbParam){
+  return new Promise((res,rej)=>{
+    const name="__cv"+(cbN++);const s=document.createElement("script");
+    const done=()=>{clearTimeout(t);window[name]=()=>{};s.remove()};
+    const t=setTimeout(()=>{done();rej(new Error("timeout"))},8000);
+    window[name]=d=>{done();res(d)};
+    s.onerror=()=>{done();rej(new Error("network"))};
+    s.src=url+"&"+cbParam+name;
+    document.head.appendChild(s);
+  });
+}
+function cleanTitle(t){
+  return t.replace(/\(feat\.[^)]*\)/gi,"")
+          .replace(/\((?:[^)]*(?:remix|mix|edit|version|remaster)[^)]*)\)/gi,"")
+          .replace(/\s+\/\s+.*/,"").replace(/[“”"]/g,"").replace(/\s+/g," ").trim();
+}
+function mainArtist(a){return a.split(/\s*(?:,|&| x | feat\.?)\s*/i)[0].trim()}
+async function fromDeezer(A,T){
+  const api="https://api.deezer.com/search?limit=5&output=jsonp&q=";
+  let d=await jsonp(api+encodeURIComponent(`artist:"${A}" track:"${T}"`),"callback=");
+  if(!d||d.error) throw new Error("deezer");
+  let hit=d.data&&d.data[0];
+  if(!hit){
+    d=await jsonp(api+encodeURIComponent(A+" "+T),"callback=");
+    if(!d||d.error) throw new Error("deezer");
+    const nA=norm(A).slice(0,6);
+    hit=(d.data||[]).find(x=>x.artist&&norm(x.artist.name).includes(nA));
+  }
+  return hit&&hit.album?(hit.album.cover_medium||hit.album.cover_small||null):null;
+}
+async function fromItunes(A,T){
+  const d=await jsonp("https://itunes.apple.com/search?entity=song&limit=1&term="+encodeURIComponent(A+" "+T),"callback=");
+  const r=d&&d.results&&d.results[0];
+  return r&&r.artworkUrl100?r.artworkUrl100:null;
+}
+async function lookup(a,t){
+  const A=mainArtist(a),T=cleanTitle(t);
+  try{const u=await fromDeezer(A,T);if(u) return u}catch(e){}
+  return await fromItunes(A,T);
+}
+const pending=new Set(),covQ=[];let active=0;
+const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);request(e.target)}}),{rootMargin:"400px"}):null;
+function observeCovers(){
+  if(!io) return;
+  document.querySelectorAll(".cover[data-k]").forEach(el=>{if(!known(el.dataset.k))io.observe(el)});
+}
+function request(el){
+  const k=el.dataset.k;if(known(k)||pending.has(k)) return;
+  pending.add(k);covQ.push({k,a:el.dataset.a,t:el.dataset.t});pump();
+}
+function pump(){
+  if(!SHARED) return; // espera o covers.json
+  while(active<3&&covQ.length){
+    const job=covQ.shift();
+    if(SHARED[job.k]!==undefined){pending.delete(job.k);continue}
+    active++;
+    lookup(job.a,job.t).then(url=>{
+      COV[job.k]=url||"";saveCov();
+      if(url) document.querySelectorAll(`.cover[data-k="${CSS.escape(job.k)}"]`).forEach(c=>{
+        if(!c.querySelector("img")) addImg(c,url);
+      });
+    }).catch(()=>{/* falha de rede: tenta de novo na próxima visita */})
+      .finally(()=>{pending.delete(job.k);active--;setTimeout(pump,200)});
+  }
+}
+function songRow(s,showStation){
+  const others=[...where[s.key]].filter(id=>id!==s.st||showStation);
+  const tags=[];
+  if(s.isNew) tags.push(`<span class="tag new">★ Inédita</span>`);
+  others.forEach(id=>{const st=byId[id];tags.push(`<button class="tag st2" style="--c:${st.c}" data-goto="${id}" title="Ver ${esc(st.name)}">${id===s.st?"":"também em "}${esc(st.name)}</button>`)});
+  const f=FAV.has(s.key);
+  return `<div class="song"><button class="fav" data-fav="${esc(s.key)}" aria-pressed="${f}" aria-label="${f?"Remover dos favoritos":"Adicionar aos favoritos"}" title="Favoritar">${f?"♥":"♡"}</button>${cover(s)}<div class="body"><span class="t">${hl(s.title)}</span><button class="a" data-artist="${esc(s.artist)}" title="Ver todas de ${esc(s.artist)}">${hl(s.artist)}</button>${tags.length?`<div class="tags">${tags.join("")}</div>`:""}</div><button class="yt" data-play="${esc(s.key)}" aria-haspopup="menu" aria-expanded="false" aria-label="Ouvir ${esc(s.title)} completa: escolher plataforma" title="Ouvir completa em…"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></button></div>`;
+}
+
+function renderMain(){
+  let stations=S.filter(s=>(!state.genre||s.genre===state.genre)&&(!state.station||s.id===state.station));
+  const filtering=state.q||state.onlyNew||state.onlyFav;
+  let html="",total=0;
+  VIEW=[];
+  if(state.view==="radio"){
+    stations.forEach(st=>{
+      if(st.talk){
+        if(filtering) return;
+        html+=`<section class="grp" style="--c:${st.c}"><h2><span class="dot"></span>${esc(st.name)}<small>${esc(st.desc)}</small></h2><p class="talk">Rádio de conversa, sem lista de músicas. ${esc(st.desc)}.</p></section>`;
+        return;
+      }
+      const list=st.list.filter(matches);
+      if(!list.length) return;
+      total+=list.length;VIEW.push(...list);
+      html+=`<section class="grp" style="--c:${st.c}" id="r-${st.id}"><h2><span class="dot"></span>${esc(st.name)}<small>${esc(st.desc)} · ${list.length} ${list.length===1?"faixa":"faixas"}</small>${st.id==="extras"||st.id==="liquid"?"":`<span class="acts"><button class="chipbtn tune" data-tune="${st.id}" title="Toca prévias da rádio em sequência">${ICON.radio}Sintonizar</button><button class="chipbtn" data-share="${st.id}" aria-label="Compartilhar ${esc(st.name)}">${ICON.share}<span>Compartilhar</span></button></span>`}</h2><div class="list">${list.map(s=>songRow(s,false)).join("")}</div></section>`;
+    });
+  } else {
+    const list=stations.flatMap(st=>st.list.filter(matches));
+    // agrupa a mesma música tocada em várias rádios
+    const seen=new Map();
+    list.forEach(s=>{if(!seen.has(s.key)) seen.set(s.key,s)});
+    const uniq=[...seen.values()].sort((a,b)=>norm(a.artist).localeCompare(norm(b.artist))||norm(a.title).localeCompare(norm(b.title)));
+    total=uniq.length;VIEW=uniq;
+    const groups={};
+    uniq.forEach(s=>{let L=norm(s.artist)[0]||"#";if(!/[a-z]/.test(L))L="#";(groups[L]=groups[L]||[]).push(s)});
+    Object.keys(groups).sort((a,b)=>a==="#"?-1:b==="#"?1:a.localeCompare(b)).forEach(L=>{
+      html+=`<section class="grp" style="--c:var(--accent)"><h2>${L.toUpperCase()}<small>${groups[L].length}</small></h2><div class="list">${groups[L].map(s=>songRow(s,true)).join("")}</div></section>`;
+    });
+  }
+  const parts=[];
+  if(state.station) parts.push(byId[state.station].name);
+  else if(state.genre) parts.push(state.genre);
+  if(state.onlyNew) parts.push("só inéditas");
+  if(state.onlyFav) parts.push("favoritas");
+  if(state.q) parts.push(`“${esc(state.q)}”`);
+  const summary=`<p class="summary"><span><b>${total}</b> ${total===1?"faixa":"faixas"}${parts.length?" em "+parts.join(", "):""}</span>${(parts.length)?`<button class="linkbtn" id="reset">Limpar filtros</button>`:""}</p>`;
+  const favbar=state.onlyFav&&FAV.size?`<div class="favbar"><button class="chipbtn tune" data-favact="play">${ICON.play.replace("<svg",'<svg fill="currentColor"')}Tocar favoritas</button><button class="chipbtn" data-favact="copy">Copiar lista</button><a class="chipbtn" href="https://www.tunemymusic.com/pt/transfer" target="_blank" rel="noopener">Levar para Spotify, YouTube… ↗</a><small>Para criar a playlist no seu app: copie a lista e, no TuneMyMusic, escolha “Texto livre” como origem.</small></div>`:"";
+  const pick=state.pick?`<div class="pick"><p>🎲 Música sorteada · ${esc(byId[state.pick.st].name)}</p>${songRow(state.pick,false)}</div>`:"";
+  const emptyMsg=state.onlyFav&&!FAV.size?"Toque no ♡ ao lado de uma música para salvá-la aqui.":"Confira a grafia ou remova um filtro.";
+  $("main").innerHTML= pick+(total||(!filtering&&html) ? summary+favbar+html :
+    `<div class="empty"><b>Nenhuma faixa encontrada</b>${emptyMsg}<br><br><button class="linkbtn" id="reset">Limpar filtros</button></div>`);
+}
+
+$("main").addEventListener("click",e=>{
+  const cv=e.target.closest("button.cover");
+  if(cv){playSong(cv.dataset.k);return}
+  const tn=e.target.closest("[data-tune]");
+  if(tn){tune(tn.dataset.tune);return}
+  const sh=e.target.closest("[data-share]");
+  if(sh){shareStation(sh.dataset.share);return}
+  const fa=e.target.closest("[data-favact]");
+  if(fa){fa.dataset.favact==="copy"?copyFavs():playFavs();return}
+  const pl=e.target.closest("[data-play]");
+  if(pl){openPlat(pl);return}
+  const fv=e.target.closest("[data-fav]");
+  if(fv){const k=fv.dataset.fav;FAV.has(k)?FAV.delete(k):FAV.add(k);saveFav();update();return}
+  const a=e.target.closest("[data-artist]");
+  if(a){state.q=a.dataset.artist;state.station=null;state.genre=null;$("q").value=state.q;update();window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});return}
+  const g=e.target.closest("[data-goto]");
+  if(g){state.station=g.dataset.goto;state.genre=null;state.q="";$("q").value="";state.view="radio";update();window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});return}
+  if(e.target.id==="reset"){state.q="";state.genre=null;state.station=null;state.onlyNew=false;state.onlyFav=false;state.pick=null;$("q").value="";update()}
+});
+
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{state.view=b.dataset.view;update()}));
+$("onlyNew").addEventListener("click",()=>{state.onlyNew=!state.onlyNew;update()});
+$("onlyFav").addEventListener("click",()=>{state.onlyFav=!state.onlyFav;update()});
+$("rand").addEventListener("click",()=>{
+  const pool=S.filter(s=>(!state.genre||s.genre===state.genre)&&(!state.station||s.id===state.station)).flatMap(s=>s.list.filter(matches));
+  if(!pool.length) return;
+  state.pick=pool[Math.floor(Math.random()*pool.length)];update();
+  window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});
+});
+window.addEventListener("hashchange",()=>{fromHash();update()});
+let t;
+$("q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{state.q=e.target.value.trim();update()},90)});
+$("clear").addEventListener("click",()=>{$("q").value="";state.q="";update();$("q").focus()});
+document.addEventListener("keydown",e=>{
+  if(e.key==="/"&&document.activeElement!==$("q")){e.preventDefault();$("q").focus()}
+  if(e.key==="Escape"&&document.activeElement===$("q")){$("q").value="";state.q="";update()}
+});
+window.addEventListener("scroll",()=>{$("top").style.display=scrollY>900?"block":"none"},{passive:true});
+$("top").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+
+/* ---------- Ouvir em… (links diretos de links.json, busca como reserva) ---------- */
+let LINKS={};
+fetch(ROOT_URL+"links.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(d=>{LINKS=d||{}}).catch(()=>{});
+const songByKey={};SONGS.forEach(s=>{songByKey[s.key]=songByKey[s.key]||s});
+let platEl=null,platBtn=null;
+function closePlat(){if(!platEl)return;platEl.remove();platEl=null;if(platBtn){platBtn.setAttribute("aria-expanded","false");platBtn=null}}
+function openPlat(btn){
+  const same=platBtn===btn;closePlat();if(same)return;
+  const s=songByKey[btn.dataset.play];if(!s)return;
+  const L=LINKS[s.key]||{},q=encodeURIComponent(mainArtist(s.artist)+" "+cleanTitle(s.title));
+  const items=[
+    ["Spotify","#1db954","S",L.s?`https://open.spotify.com/track/${L.s}`:`https://open.spotify.com/search/${q}`,!!L.s],
+    ["YouTube","#ff0033","▶",`https://www.youtube.com/results?search_query=${q}`,false],
+    ["YouTube Music","#ff0033","♪",`https://music.youtube.com/search?q=${q}`,false],
+    ["Apple Music","#fa2d48","A",L.a?`https://music.apple.com/br/album/${L.a}`:`https://music.apple.com/br/search?term=${q}`,!!L.a],
+    ["Deezer","#a238ff","D",L.d?`https://www.deezer.com/track/${L.d}`:`https://www.deezer.com/search/${q}`,!!L.d],
+  ];
+  if(L.d) items.push(["Todas as plataformas","#6c5f80","+",`https://song.link/d/${L.d}`,null]);
+  platEl=document.createElement("div");platEl.className="plat";platEl.setAttribute("role","menu");
+  platEl.innerHTML=`<div class="hd">${esc(s.artist)} — ${esc(s.title)}</div>`+items.map(([n,c,i,u,direct])=>
+    `<a role="menuitem" href="${esc(u)}" target="_blank" rel="noopener"><span class="dot" style="background:${c}">${i}</span>${n}<span class="k${direct?" ok":""}">${direct===null?"song.link ↗":direct?"faixa ↗":"busca"}</span></a>`).join("");
+  document.body.appendChild(platEl);
+  const r=btn.getBoundingClientRect(),w=platEl.offsetWidth,h=platEl.offsetHeight;
+  let top=r.bottom+6;if(top+h>innerHeight-8)top=Math.max(8,r.top-h-6);
+  platEl.style.top=top+"px";platEl.style.left=Math.max(8,Math.min(r.right-w,innerWidth-w-8))+"px";
+  platBtn=btn;btn.setAttribute("aria-expanded","true");
+  platEl.querySelector("a").focus({preventScroll:true});
+  platEl.addEventListener("click",e=>{if(e.target.closest("a"))setTimeout(closePlat,0)});
+}
+document.addEventListener("click",e=>{if(platEl&&!platEl.contains(e.target)&&!e.target.closest("[data-play]"))closePlat()});
+document.addEventListener("keydown",e=>{
+  if(!platEl)return;
+  if(e.key==="Escape"){const b=platBtn;closePlat();b&&b.focus()}
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const as=[...platEl.querySelectorAll("a")],i=as.indexOf(document.activeElement);as[(i+(e.key==="ArrowDown"?1:-1)+as.length)%as.length].focus()}
+});
+window.addEventListener("scroll",closePlat,{passive:true});
+window.addEventListener("resize",closePlat);
+
+/* ---------- Player: prévias de 30 s, fila e modo rádio ---------- */
+const GC_CODE=""; // código do GoatCounter (ex.: "dialdeleonida"); vazio = sem contagem de visitas
+if(GC_CODE){const g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter=`https://${GC_CODE}.goatcounter.com/count`;document.head.appendChild(g)}
+function track(ev){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:ev,title:ev,event:true})}catch(e){}}
+const audio=new Audio();audio.preload="none";
+let pvKey=null,audioKey=null,pvReq=0,queue=[],qi=-1,tuned=null,VIEW=[];const pvCache={};
+const ICON={
+  play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
+  pause:'<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>',
+  prev:'<svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>',
+  next:'<svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>',
+  radio:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>'
+};
+function toast(msg){document.querySelectorAll(".toast").forEach(t=>t.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+function pvEls(k){return document.querySelectorAll(`.cover[data-k="${CSS.escape(k)}"]`)}
+function pvMark(k,cls,on){if(k)pvEls(k).forEach(c=>{c.classList.toggle(cls,on);if(cls==="playing"){c.setAttribute("aria-label",(on?"Pausar":"Tocar")+" prévia de "+c.dataset.t);if(!on)c.style.removeProperty("--p")}})}
+async function previewUrl(k){
+  if(pvCache[k]&&(pvCache[k].t>Date.now()-3600e3)) return pvCache[k].u;
+  const L=LINKS[k]||{};let u=null;
+  if(L.d){try{const d=await jsonp(`https://api.deezer.com/track/${L.d}?output=jsonp`,"callback=");u=d&&d.preview||null}catch(e){}}
+  if(!u&&L.a){const id=String(L.a).split("i=")[1];if(id){try{const d=await jsonp(`https://itunes.apple.com/lookup?id=${id}&country=BR`,"callback=");const r=d&&d.results&&d.results[0];u=r&&r.previewUrl||null}catch(e){}}}
+  pvCache[k]={u,t:Date.now()};return u;
+}
+/* vinheta original: chiado de sintonia + três notas derivadas do nome da rádio */
+let actx=null;
+function playJingle(st){
+  try{
+    actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==="suspended") actx.resume();
+    const t=actx.currentTime+.02,out=actx.createGain();out.gain.value=.22;out.connect(actx.destination);
+    const len=Math.floor(actx.sampleRate*.5),buf=actx.createBuffer(1,len,actx.sampleRate),d=buf.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=Math.random()*2-1;
+    const n=actx.createBufferSource();n.buffer=buf;
+    const bp=actx.createBiquadFilter();bp.type="bandpass";bp.Q.value=4;bp.frequency.setValueAtTime(300,t);bp.frequency.exponentialRampToValueAtTime(3200,t+.45);
+    const ng=actx.createGain();ng.gain.setValueAtTime(.0001,t);ng.gain.exponentialRampToValueAtTime(.7,t+.06);ng.gain.exponentialRampToValueAtTime(.0001,t+.5);
+    n.connect(bp).connect(ng).connect(out);n.start(t);n.stop(t+.5);
+    const h=hashStr(st.name),base=[262,294,330,349,392,440][h%6],steps=[[0,4,7],[0,5,9],[0,3,7],[0,7,12],[0,4,9]][h%5];
+    steps.forEach((x,j)=>{const o=actx.createOscillator(),g=actx.createGain(),t0=t+.5+j*.15;o.type=j===2?"sine":"triangle";o.frequency.value=base*Math.pow(2,x/12);
+      g.gain.setValueAtTime(.0001,t0);g.gain.exponentialRampToValueAtTime(.55,t0+.02);g.gain.exponentialRampToValueAtTime(.0001,t0+(j===2?.7:.35));o.connect(g).connect(out);o.start(t0);o.stop(t0+.75)});
+  }catch(e){}
+  return new Promise(r=>setTimeout(r,1250));
+}
+/* barra do player */
+document.body.insertAdjacentHTML("beforeend",`<div class="player" id="player" hidden role="region" aria-label="Player de prévias">
+  <div class="pbar" id="pBar" title="Clique para avançar"><span id="pProg"></span></div>
+  <div class="wrap pin">
+    <span class="pcov" id="pCov" aria-hidden="true"></span>
+    <div class="pinfo"><em id="pSt"></em><b id="pT"></b><span id="pA"></span></div>
+    <div class="pctl"><button id="pPrev" class="pv" aria-label="Faixa anterior">${ICON.prev}</button><button id="pPlay" class="pp" aria-label="Pausar">${ICON.pause}</button><button id="pNext" aria-label="Próxima faixa">${ICON.next}</button></div>
+    <button class="pclose" id="pClose" aria-label="Fechar player">✕</button>
+  </div></div>`);
+function showPlayer(s,{tuning=false}={}){
+  const st=byId[s.st],P=$("player");
+  P.hidden=false;document.body.classList.add("has-player");P.style.setProperty("--c",st.c);P.classList.toggle("tuning",tuning);
+  $("pSt").textContent=tuned?`📻 ${byId[tuned].name} · ao vivo`:`Prévia · ${st.name}`;
+  $("pT").textContent=tuning?"Sintonizando…":s.title;$("pA").textContent=tuning?byId[tuned].desc:s.artist;
+  const art=(SHARED&&SHARED[s.key])||COV[s.key];
+  $("pCov").style.backgroundImage=art&&!tuning?`url("${art}")`:"";$("pCov").textContent=art&&!tuning?"":initials(tuning?byId[tuned].name:s.artist);
+  $("pProg").style.width="0";
+}
+function setPlayIcon(){const on=!audio.paused;$("pPlay").innerHTML=on?ICON.pause:ICON.play;$("pPlay").setAttribute("aria-label",on?"Pausar":"Tocar")}
+function mediaMeta(s){
+  if(!("mediaSession" in navigator))return;
+  const art=(SHARED&&SHARED[s.key])||COV[s.key];
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:s.artist,album:(tuned?byId[tuned].name:byId[s.st].name)+" · Dial de Leonida",artwork:art?[{src:art,sizes:"250x250"}]:[]})}catch(e){}
+}
+async function playAt(i,{jingle=false,tries=0,dir=1}={}){
+  if(!queue.length)return;
+  i=((i%queue.length)+queue.length)%queue.length;qi=i;const s=queue[i];
+  audio.pause();pvMark(pvKey,"playing",false);pvMark(pvKey,"loading",false);
+  pvKey=s.key;const req=++pvReq;pvMark(s.key,"loading",true);
+  showPlayer(s,{tuning:jingle&&!!tuned});
+  const [u]=await Promise.all([previewUrl(s.key),jingle&&tuned?playJingle(byId[tuned]):null]);
+  if(req!==pvReq)return;
+  pvMark(s.key,"loading",false);showPlayer(s);
+  if(!u){
+    if(queue.length>1&&tries<10)return playAt(i+dir,{jingle:false,tries:tries+1,dir});
+    pvKey=null;audioKey=null;audio.removeAttribute("src");setPlayIcon();
+    pvEls(s.key).forEach(c=>{c.classList.add("nopv");setTimeout(()=>c.classList.remove("nopv"),1500)});
+    toast("Prévia indisponível para esta faixa");return;
+  }
+  audio.src=u;audioKey=s.key;
+  audio.play().catch(()=>{setPlayIcon();toast("Toque ▶ no player para começar")});
+  mediaMeta(s);previewUrl((queue[(i+1)%queue.length]||{}).key||"");
+}
+function playSong(k){
+  if(audioKey===k&&pvKey===k){audio.paused?audio.play().catch(()=>{}):audio.pause();return}
+  tuned=null;
+  let i=VIEW.findIndex(s=>s.key===k);
+  if(i<0){queue=[songByKey[k]];i=0}else queue=VIEW.slice();
+  playAt(i);track("previa");
+}
+function tune(id){
+  const st=byId[id];if(!st||!st.list||!st.list.length)return;
+  tuned=id;queue=st.list.slice();
+  playAt(Math.floor(Math.random()*queue.length),{jingle:true});track("sintonizar/"+id);
+}
+function stopPlayer(){pvReq++;audio.pause();pvMark(pvKey,"playing",false);pvMark(pvKey,"loading",false);pvKey=audioKey=null;tuned=null;audio.removeAttribute("src");$("player").hidden=true;document.body.classList.remove("has-player")}
+audio.addEventListener("play",()=>{pvMark(pvKey,"playing",true);setPlayIcon()});
+audio.addEventListener("pause",()=>{pvMark(pvKey,"playing",false);setPlayIcon()});
+audio.addEventListener("ended",()=>{pvMark(pvKey,"playing",false);if(queue.length>1)playAt(qi+1,{jingle:!!tuned});else setPlayIcon()});
+audio.addEventListener("timeupdate",()=>{if(!pvKey||!audio.duration)return;const p=audio.currentTime/audio.duration;pvEls(pvKey).forEach(c=>c.style.setProperty("--p",p.toFixed(3)));$("pProg").style.width=(p*100).toFixed(1)+"%"});
+$("pPlay").addEventListener("click",()=>{if(!audio.src){if(queue.length)playAt(qi);return}audio.paused?audio.play().catch(()=>{}):audio.pause()});
+$("pNext").addEventListener("click",()=>playAt(qi+1,{jingle:!!tuned}));
+$("pPrev").addEventListener("click",()=>{if(audio.currentTime>3){audio.currentTime=0;return}playAt(qi-1,{dir:-1})});
+$("pClose").addEventListener("click",stopPlayer);
+$("pBar").addEventListener("click",e=>{if(!audio.duration)return;const r=e.currentTarget.getBoundingClientRect();audio.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*audio.duration});
+if("mediaSession" in navigator){try{
+  navigator.mediaSession.setActionHandler("play",()=>audio.play());
+  navigator.mediaSession.setActionHandler("pause",()=>audio.pause());
+  navigator.mediaSession.setActionHandler("nexttrack",()=>playAt(qi+1,{jingle:!!tuned}));
+  navigator.mediaSession.setActionHandler("previoustrack",()=>playAt(qi-1,{dir:-1}));
+}catch(e){}}
+document.addEventListener("keydown",e=>{
+  if(/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)||!pvKey)return;
+  if(e.key===" "&&!/^(BUTTON|A)$/.test(document.activeElement.tagName)){e.preventDefault();audio.paused?audio.play().catch(()=>{}):audio.pause()}
+  if(e.key==="n"||e.key==="N")playAt(qi+1,{jingle:!!tuned});
+});
+/* compartilhar e exportar favoritas */
+async function shareStation(id){
+  const st=byId[id],url=new URL(id+"/",ROOT_URL).href,title=`${st.name} – músicas da rádio de GTA 6`;
+  track("compartilhar/"+id);
+  if(navigator.share){try{await navigator.share({title,text:`${title} · Dial de Leonida`,url});return}catch(e){if(e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(url);toast("Link copiado: "+url)}catch(e){prompt("Copie o link:",url)}
+}
+function favSongs(){return [...FAV].map(k=>songByKey[k]).filter(Boolean)}
+async function copyFavs(){
+  const txt=favSongs().map(s=>`${s.artist} - ${s.title}`).join("\n");
+  try{await navigator.clipboard.writeText(txt);toast(`${favSongs().length} músicas copiadas`)}catch(e){prompt("Copie a lista:",txt)}
+  track("copiar-favoritas");
+}
+function playFavs(){const l=favSongs();if(!l.length)return;tuned=null;queue=l;playAt(0);track("tocar-favoritas")}
+/* barra compacta ao rolar (celular) */
+const barEl=document.querySelector(".bar");
+let barTop=0;const measureBar=()=>{barEl.classList.remove("compact");barTop=barEl.getBoundingClientRect().top+scrollY};
+measureBar();window.addEventListener("resize",measureBar);
+window.addEventListener("scroll",()=>{const c=barEl.classList.contains("compact");if(!c&&scrollY>barTop+60)barEl.classList.add("compact");else if(c&&scrollY<barTop-40)barEl.classList.remove("compact")},{passive:true});
+/* app instalável */
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register(ROOT_URL+"sw.js",{scope:ROOT_URL}).catch(()=>{});
+
+function update(){
+  document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===state.view));
+  $("onlyNew").setAttribute("aria-pressed",state.onlyNew);
+  $("onlyFav").setAttribute("aria-pressed",state.onlyFav);
+  $("favN").textContent=FAV.size?`(${FAV.size})`:"";
+  const want=new URL(state.station?state.station+"/":"",ROOT_URL).pathname;
+  if(location.pathname!==want||location.hash) history.replaceState(null,"",want+location.search);
+  const h1=state.station?`${esc(byId[state.station].name)} <span class="fq">músicas da rádio de GTA 6</span>`:`Dial de Leonida <span class="fq">todas as músicas de GTA 6</span>`;
+  if($("h1").innerHTML!==h1)$("h1").innerHTML=h1;
+  document.title=state.station?`${byId[state.station].name} – músicas da rádio de GTA 6 · Dial de Leonida`:DEFAULT_TITLE;
+  $("clear").style.display=state.q?"block":"none";
+  $("kbd").style.display=state.q?"none":"";
+  closePlat();renderGenres();renderDial();renderMain();observeCovers();
+}
+update();
+</script>
+</body>
+</html>

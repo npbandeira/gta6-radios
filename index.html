@@ -3,9 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dial de Leonida – músicas das rádios de GTA 6</title>
+<!--META-->
+<title>Dial de Leonida – todas as músicas das rádios de GTA 6</title>
+<meta name="description" content="Todas as 880 músicas das 24 rádios de GTA 6: busque por música ou artista, ouça prévias de 30 s, sintonize cada rádio e abra as faixas no Spotify, Apple Music, Deezer e YouTube.">
+<link rel="canonical" href="https://npbandeira.github.io/gta6-radios/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dial de Leonida">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dial de Leonida – todas as músicas das rádios de GTA 6">
+<meta property="og:description" content="880 músicas, 24 rádios. Ouça prévias, sintonize cada rádio e abra no seu app de música.">
+<meta property="og:url" content="https://npbandeira.github.io/gta6-radios/">
+<meta property="og:image" content="https://npbandeira.github.io/gta6-radios/og/index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/META-->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#e23e78">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,10 +102,41 @@ main{padding:18px 0 60px}
 .summary{color:var(--muted);font-size:14px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .summary b{color:var(--ink)}
 .linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0}
-.grp{margin:0 0 26px}
+.grp{margin:0 0 26px;content-visibility:auto;contain-intrinsic-size:auto 900px}
 .grp h2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em}
 .grp h2 .dot{width:12px;height:12px;border-radius:50%;background:var(--c);align-self:center;flex:0 0 auto}
 .grp h2 small{font-family:Manrope,sans-serif;font-weight:500;font-size:14px;color:var(--muted)}
+.grp h2 .acts{margin-left:auto;display:flex;gap:6px;align-self:center}
+.chipbtn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:7px 12px;font:700 13px Manrope,sans-serif;cursor:pointer;background:var(--chip);color:var(--ink);text-decoration:none;white-space:nowrap}
+.chipbtn:hover{background:color-mix(in srgb,var(--c,var(--accent)) 22%,var(--chip))}
+.chipbtn.tune{background:var(--c,var(--accent));color:#fff}
+.chipbtn.tune:hover{filter:brightness(1.08);background:var(--c,var(--accent))}
+.chipbtn svg{width:15px;height:15px}
+.favbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:-4px 0 18px}
+.favbar small{color:var(--muted);font-size:12.5px;flex-basis:100%}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -8px 28px rgb(20 10 40/.12);animation:slideup .22s ease-out}
+@keyframes slideup{from{transform:translateY(100%)}to{transform:none}}
+.player[hidden]{display:none}
+.pbar{height:4px;background:var(--line);cursor:pointer;position:relative}
+.pbar::before{content:"";position:absolute;inset:-8px 0}
+.pbar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--sun))}
+.pin{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.pcov{width:46px;height:46px;border-radius:10px;flex:0 0 auto;background:linear-gradient(135deg,var(--c,var(--accent)),var(--sun)) center/cover;display:grid;place-items:center;color:#fff;font:800 16px "Bricolage Grotesque",sans-serif}
+.pinfo{flex:1;min-width:0}
+.pinfo b,.pinfo span,.pinfo em{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pinfo em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--c,var(--accent))}
+.pinfo span{color:var(--muted);font-size:13.5px}
+.pctl{display:flex;align-items:center;gap:4px}
+.pctl button,.pclose{border:0;background:none;color:var(--ink);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.pctl button:hover,.pclose:hover{background:var(--chip)}
+.pctl svg{width:20px;height:20px;fill:currentColor}
+.pctl .pp{width:46px;height:46px;background:var(--ink);color:var(--bg)}
+.pctl .pp:hover{background:var(--ink);filter:brightness(1.2)}
+.pclose{color:var(--muted);font-size:16px}
+.player.tuning .pinfo b{animation:pulse .5s infinite alternate}
+body.has-player{padding-bottom:84px}
+body.has-player .top{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+body.has-player .toast{bottom:100px}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:2px 18px}
 .song{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px solid var(--line);min-width:0}
 .song .t{font-weight:700;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -143,6 +189,18 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px;border-top:1px soli
   .list{grid-template-columns:1fr}
   .search kbd{display:none}
   .st{width:116px}
+  .row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:0 14px}
+  .row::-webkit-scrollbar{display:none}
+  .search{flex:0 0 78vw}
+  .row>*{flex-shrink:0}
+  .seg button,.toggle{white-space:nowrap}
+  .bar.compact{padding:8px 0 6px}
+  .bar.compact .genres{display:none}
+  .bar.compact .dialwrap{margin-top:8px}
+  .bar.compact .st{padding:6px 9px;width:auto}
+  .bar.compact .st .k,.bar.compact .st .q{display:none}
+  .grp h2 .acts{margin-left:0;flex-basis:100%}
+  .pctl .pv{display:none}
 }
 @media (prefers-reduced-motion:no-preference){
   .st,.g,.seg button{transition:background .15s,border-color .15s,opacity .15s}
@@ -151,7 +209,7 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px;border-top:1px soli
 </head>
 <body>
 <header class="wrap hero">
-  <h1>Dial de Leonida <span class="fq">todas as músicas de GTA 6</span></h1>
+  <h1 id="h1">Dial de Leonida <span class="fq">todas as músicas de GTA 6</span></h1>
   <p>Busque por música ou artista, filtre por rádio ou gênero e veja em quais estações cada faixa toca. Toque no nome de um artista para ver todas as músicas dele.</p>
   <div class="stats" id="stats"></div>
 </header>
@@ -179,7 +237,7 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px;border-top:1px soli
 </div>
 
 <main class="wrap" id="main" aria-live="polite"></main>
-<footer class="wrap">Fonte: lista publicada pela Rolling Stone Brasil / Terra em 24 nov. 2026. ★ indica faixa inédita, exclusiva do jogo. “Músicas adicionais” são faixas que tocam no jogo fora das rádios. Capas, prévias de 30 s e links diretos vêm do Deezer, do Apple Music e do Spotify, encontrados automaticamente; alguns podem não corresponder à faixa. Toque na capa para ouvir a prévia.</footer>
+<footer class="wrap">Fonte: lista publicada pela Rolling Stone Brasil / Terra em 24 nov. 2026. ★ indica faixa inédita, exclusiva do jogo. “Músicas adicionais” são faixas que tocam no jogo fora das rádios. Capas, prévias de 30 s e links diretos vêm do Deezer, do Apple Music e do Spotify, encontrados automaticamente; alguns podem não corresponder à faixa. Toque na capa para ouvir a prévia.<br><br><b>Projeto de fã, sem fins lucrativos.</b> Não tem ligação com a Rockstar Games nem com a Take-Two Interactive. GTA, Grand Theft Auto, os nomes das rádios e as músicas pertencem aos seus respectivos donos. As prévias de 30 s são servidas pelo Deezer e pelo Apple Music.</footer>
 <button class="top" id="top" aria-label="Voltar ao topo">↑</button>
 
 <script>
@@ -1093,7 +1151,9 @@ const state={q:"",genre:null,station:null,onlyNew:false,onlyFav:false,view:"radi
 let FAV=new Set();
 try{FAV=new Set(JSON.parse(localStorage.getItem("gta6fav")||"[]"))}catch(e){}
 function saveFav(){try{localStorage.setItem("gta6fav",JSON.stringify([...FAV]))}catch(e){}}
-const fromHash=()=>{const h=location.hash.slice(1);state.station=byId[h]?h:null};
+const ROOT_URL=new URL(window.ROOT||"./",location.href).href; // raiz do site (as páginas por rádio ficam em /<id>/)
+const DEFAULT_TITLE=document.title;
+const fromHash=()=>{const h=location.hash.slice(1);state.station=byId[h]?h:(byId[window.PRESET]?window.PRESET:null)};
 fromHash();
 const $=id=>document.getElementById(id);
 
@@ -1171,7 +1231,7 @@ let covSaveT;
 /* covers.json: capas pré-geradas, iguais para todos os visitantes (tem prioridade sobre o cache local) */
 let SHARED=null;
 const known=k=>k in COV||(SHARED&&k in SHARED);
-fetch("covers.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{
+fetch(ROOT_URL+"covers.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{
   SHARED=d||{};
   document.querySelectorAll(".cover[data-k]").forEach(c=>{const u=SHARED[c.dataset.k];if(u&&!c.querySelector("img"))addImg(c,u)});
   pump();
@@ -1227,7 +1287,7 @@ async function lookup(a,t){
   try{const u=await fromDeezer(A,T);if(u) return u}catch(e){}
   return await fromItunes(A,T);
 }
-const pending=new Set(),queue=[];let active=0;
+const pending=new Set(),covQ=[];let active=0;
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);request(e.target)}}),{rootMargin:"400px"}):null;
 function observeCovers(){
   if(!io) return;
@@ -1235,12 +1295,12 @@ function observeCovers(){
 }
 function request(el){
   const k=el.dataset.k;if(known(k)||pending.has(k)) return;
-  pending.add(k);queue.push({k,a:el.dataset.a,t:el.dataset.t});pump();
+  pending.add(k);covQ.push({k,a:el.dataset.a,t:el.dataset.t});pump();
 }
 function pump(){
   if(!SHARED) return; // espera o covers.json
-  while(active<3&&queue.length){
-    const job=queue.shift();
+  while(active<3&&covQ.length){
+    const job=covQ.shift();
     if(SHARED[job.k]!==undefined){pending.delete(job.k);continue}
     active++;
     lookup(job.a,job.t).then(url=>{
@@ -1265,6 +1325,7 @@ function renderMain(){
   let stations=S.filter(s=>(!state.genre||s.genre===state.genre)&&(!state.station||s.id===state.station));
   const filtering=state.q||state.onlyNew||state.onlyFav;
   let html="",total=0;
+  VIEW=[];
   if(state.view==="radio"){
     stations.forEach(st=>{
       if(st.talk){
@@ -1274,8 +1335,8 @@ function renderMain(){
       }
       const list=st.list.filter(matches);
       if(!list.length) return;
-      total+=list.length;
-      html+=`<section class="grp" style="--c:${st.c}" id="r-${st.id}"><h2><span class="dot"></span>${esc(st.name)}<small>${esc(st.desc)} · ${list.length} ${list.length===1?"faixa":"faixas"}</small></h2><div class="list">${list.map(s=>songRow(s,false)).join("")}</div></section>`;
+      total+=list.length;VIEW.push(...list);
+      html+=`<section class="grp" style="--c:${st.c}" id="r-${st.id}"><h2><span class="dot"></span>${esc(st.name)}<small>${esc(st.desc)} · ${list.length} ${list.length===1?"faixa":"faixas"}</small>${st.id==="extras"||st.id==="liquid"?"":`<span class="acts"><button class="chipbtn tune" data-tune="${st.id}" title="Toca prévias da rádio em sequência">${ICON.radio}Sintonizar</button><button class="chipbtn" data-share="${st.id}" aria-label="Compartilhar ${esc(st.name)}">${ICON.share}<span>Compartilhar</span></button></span>`}</h2><div class="list">${list.map(s=>songRow(s,false)).join("")}</div></section>`;
     });
   } else {
     const list=stations.flatMap(st=>st.list.filter(matches));
@@ -1283,7 +1344,7 @@ function renderMain(){
     const seen=new Map();
     list.forEach(s=>{if(!seen.has(s.key)) seen.set(s.key,s)});
     const uniq=[...seen.values()].sort((a,b)=>norm(a.artist).localeCompare(norm(b.artist))||norm(a.title).localeCompare(norm(b.title)));
-    total=uniq.length;
+    total=uniq.length;VIEW=uniq;
     const groups={};
     uniq.forEach(s=>{let L=norm(s.artist)[0]||"#";if(!/[a-z]/.test(L))L="#";(groups[L]=groups[L]||[]).push(s)});
     Object.keys(groups).sort((a,b)=>a==="#"?-1:b==="#"?1:a.localeCompare(b)).forEach(L=>{
@@ -1297,15 +1358,22 @@ function renderMain(){
   if(state.onlyFav) parts.push("favoritas");
   if(state.q) parts.push(`“${esc(state.q)}”`);
   const summary=`<p class="summary"><span><b>${total}</b> ${total===1?"faixa":"faixas"}${parts.length?" em "+parts.join(", "):""}</span>${(parts.length)?`<button class="linkbtn" id="reset">Limpar filtros</button>`:""}</p>`;
+  const favbar=state.onlyFav&&FAV.size?`<div class="favbar"><button class="chipbtn tune" data-favact="play">${ICON.play.replace("<svg",'<svg fill="currentColor"')}Tocar favoritas</button><button class="chipbtn" data-favact="copy">Copiar lista</button><a class="chipbtn" href="https://www.tunemymusic.com/pt/transfer" target="_blank" rel="noopener">Levar para Spotify, YouTube… ↗</a><small>Para criar a playlist no seu app: copie a lista e, no TuneMyMusic, escolha “Texto livre” como origem.</small></div>`:"";
   const pick=state.pick?`<div class="pick"><p>🎲 Música sorteada · ${esc(byId[state.pick.st].name)}</p>${songRow(state.pick,false)}</div>`:"";
   const emptyMsg=state.onlyFav&&!FAV.size?"Toque no ♡ ao lado de uma música para salvá-la aqui.":"Confira a grafia ou remova um filtro.";
-  $("main").innerHTML= pick+(total||(!filtering&&html) ? summary+html :
+  $("main").innerHTML= pick+(total||(!filtering&&html) ? summary+favbar+html :
     `<div class="empty"><b>Nenhuma faixa encontrada</b>${emptyMsg}<br><br><button class="linkbtn" id="reset">Limpar filtros</button></div>`);
 }
 
 $("main").addEventListener("click",e=>{
   const cv=e.target.closest("button.cover");
-  if(cv){togglePreview(cv.dataset.k);return}
+  if(cv){playSong(cv.dataset.k);return}
+  const tn=e.target.closest("[data-tune]");
+  if(tn){tune(tn.dataset.tune);return}
+  const sh=e.target.closest("[data-share]");
+  if(sh){shareStation(sh.dataset.share);return}
+  const fa=e.target.closest("[data-favact]");
+  if(fa){fa.dataset.favact==="copy"?copyFavs():playFavs();return}
   const pl=e.target.closest("[data-play]");
   if(pl){openPlat(pl);return}
   const fv=e.target.closest("[data-fav]");
@@ -1339,7 +1407,7 @@ $("top").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"})
 
 /* ---------- Ouvir em… (links diretos de links.json, busca como reserva) ---------- */
 let LINKS={};
-fetch("links.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(d=>{LINKS=d||{}}).catch(()=>{});
+fetch(ROOT_URL+"links.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(d=>{LINKS=d||{}}).catch(()=>{});
 const songByKey={};SONGS.forEach(s=>{songByKey[s.key]=songByKey[s.key]||s});
 let platEl=null,platBtn=null;
 function closePlat(){if(!platEl)return;platEl.remove();platEl=null;if(platBtn){platBtn.setAttribute("aria-expanded","false");platBtn=null}}
@@ -1375,9 +1443,20 @@ document.addEventListener("keydown",e=>{
 window.addEventListener("scroll",closePlat,{passive:true});
 window.addEventListener("resize",closePlat);
 
-/* ---------- Prévia de 30 s (Deezer; Apple Music de reserva) ---------- */
+/* ---------- Player: prévias de 30 s, fila e modo rádio ---------- */
+const GC_CODE=""; // código do GoatCounter (ex.: "dialdeleonida"); vazio = sem contagem de visitas
+if(GC_CODE){const g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter=`https://${GC_CODE}.goatcounter.com/count`;document.head.appendChild(g)}
+function track(ev){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:ev,title:ev,event:true})}catch(e){}}
 const audio=new Audio();audio.preload="none";
-let pvKey=null,pvReq=0;const pvCache={};
+let pvKey=null,audioKey=null,pvReq=0,queue=[],qi=-1,tuned=null,VIEW=[];const pvCache={};
+const ICON={
+  play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',
+  pause:'<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>',
+  prev:'<svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>',
+  next:'<svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>',
+  radio:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>'
+};
 function toast(msg){document.querySelectorAll(".toast").forEach(t=>t.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
 function pvEls(k){return document.querySelectorAll(`.cover[data-k="${CSS.escape(k)}"]`)}
 function pvMark(k,cls,on){if(k)pvEls(k).forEach(c=>{c.classList.toggle(cls,on);if(cls==="playing"){c.setAttribute("aria-label",(on?"Pausar":"Tocar")+" prévia de "+c.dataset.t);if(!on)c.style.removeProperty("--p")}})}
@@ -1388,32 +1467,133 @@ async function previewUrl(k){
   if(!u&&L.a){const id=String(L.a).split("i=")[1];if(id){try{const d=await jsonp(`https://itunes.apple.com/lookup?id=${id}&country=BR`,"callback=");const r=d&&d.results&&d.results[0];u=r&&r.previewUrl||null}catch(e){}}}
   pvCache[k]={u,t:Date.now()};return u;
 }
-async function togglePreview(k){
-  if(pvKey===k&&audio.src){if(audio.paused)audio.play().catch(()=>{});else audio.pause();return}
-  audio.pause();pvMark(pvKey,"playing",false);pvMark(pvKey,"loading",false);
-  pvKey=k;const req=++pvReq;pvMark(k,"loading",true);
-  const u=await previewUrl(k);
-  if(req!==pvReq) return;
-  pvMark(k,"loading",false);
-  if(!u){pvKey=null;audio.removeAttribute("src");pvEls(k).forEach(c=>{c.classList.add("nopv");setTimeout(()=>c.classList.remove("nopv"),1500)});toast("Prévia indisponível para esta faixa");return}
-  audio.src=u;
-  audio.play().catch(()=>{pvMark(k,"playing",false);toast("Não foi possível tocar a prévia")});
-  const s=songByKey[k];
-  if(s&&"mediaSession" in navigator){const art=(SHARED&&SHARED[k])||COV[k];try{navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:s.artist,album:"Dial de Leonida · "+byId[s.st].name,artwork:art?[{src:art,sizes:"250x250"}]:[]})}catch(e){}}
+/* vinheta original: chiado de sintonia + três notas derivadas do nome da rádio */
+let actx=null;
+function playJingle(st){
+  try{
+    actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==="suspended") actx.resume();
+    const t=actx.currentTime+.02,out=actx.createGain();out.gain.value=.22;out.connect(actx.destination);
+    const len=Math.floor(actx.sampleRate*.5),buf=actx.createBuffer(1,len,actx.sampleRate),d=buf.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=Math.random()*2-1;
+    const n=actx.createBufferSource();n.buffer=buf;
+    const bp=actx.createBiquadFilter();bp.type="bandpass";bp.Q.value=4;bp.frequency.setValueAtTime(300,t);bp.frequency.exponentialRampToValueAtTime(3200,t+.45);
+    const ng=actx.createGain();ng.gain.setValueAtTime(.0001,t);ng.gain.exponentialRampToValueAtTime(.7,t+.06);ng.gain.exponentialRampToValueAtTime(.0001,t+.5);
+    n.connect(bp).connect(ng).connect(out);n.start(t);n.stop(t+.5);
+    const h=hashStr(st.name),base=[262,294,330,349,392,440][h%6],steps=[[0,4,7],[0,5,9],[0,3,7],[0,7,12],[0,4,9]][h%5];
+    steps.forEach((x,j)=>{const o=actx.createOscillator(),g=actx.createGain(),t0=t+.5+j*.15;o.type=j===2?"sine":"triangle";o.frequency.value=base*Math.pow(2,x/12);
+      g.gain.setValueAtTime(.0001,t0);g.gain.exponentialRampToValueAtTime(.55,t0+.02);g.gain.exponentialRampToValueAtTime(.0001,t0+(j===2?.7:.35));o.connect(g).connect(out);o.start(t0);o.stop(t0+.75)});
+  }catch(e){}
+  return new Promise(r=>setTimeout(r,1250));
 }
-audio.addEventListener("play",()=>pvMark(pvKey,"playing",true));
-audio.addEventListener("pause",()=>pvMark(pvKey,"playing",false));
-audio.addEventListener("ended",()=>{pvMark(pvKey,"playing",false);pvKey=null});
-audio.addEventListener("timeupdate",()=>{if(!pvKey||!audio.duration)return;const p=(audio.currentTime/audio.duration).toFixed(3);pvEls(pvKey).forEach(c=>c.style.setProperty("--p",p))});
-document.addEventListener("keydown",e=>{if(e.key===" "&&pvKey&&!/^(INPUT|TEXTAREA|BUTTON|A)$/.test(document.activeElement.tagName)){e.preventDefault();togglePreview(pvKey)}});
+/* barra do player */
+document.body.insertAdjacentHTML("beforeend",`<div class="player" id="player" hidden role="region" aria-label="Player de prévias">
+  <div class="pbar" id="pBar" title="Clique para avançar"><span id="pProg"></span></div>
+  <div class="wrap pin">
+    <span class="pcov" id="pCov" aria-hidden="true"></span>
+    <div class="pinfo"><em id="pSt"></em><b id="pT"></b><span id="pA"></span></div>
+    <div class="pctl"><button id="pPrev" class="pv" aria-label="Faixa anterior">${ICON.prev}</button><button id="pPlay" class="pp" aria-label="Pausar">${ICON.pause}</button><button id="pNext" aria-label="Próxima faixa">${ICON.next}</button></div>
+    <button class="pclose" id="pClose" aria-label="Fechar player">✕</button>
+  </div></div>`);
+function showPlayer(s,{tuning=false}={}){
+  const st=byId[s.st],P=$("player");
+  P.hidden=false;document.body.classList.add("has-player");P.style.setProperty("--c",st.c);P.classList.toggle("tuning",tuning);
+  $("pSt").textContent=tuned?`📻 ${byId[tuned].name} · ao vivo`:`Prévia · ${st.name}`;
+  $("pT").textContent=tuning?"Sintonizando…":s.title;$("pA").textContent=tuning?byId[tuned].desc:s.artist;
+  const art=(SHARED&&SHARED[s.key])||COV[s.key];
+  $("pCov").style.backgroundImage=art&&!tuning?`url("${art}")`:"";$("pCov").textContent=art&&!tuning?"":initials(tuning?byId[tuned].name:s.artist);
+  $("pProg").style.width="0";
+}
+function setPlayIcon(){const on=!audio.paused;$("pPlay").innerHTML=on?ICON.pause:ICON.play;$("pPlay").setAttribute("aria-label",on?"Pausar":"Tocar")}
+function mediaMeta(s){
+  if(!("mediaSession" in navigator))return;
+  const art=(SHARED&&SHARED[s.key])||COV[s.key];
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:s.artist,album:(tuned?byId[tuned].name:byId[s.st].name)+" · Dial de Leonida",artwork:art?[{src:art,sizes:"250x250"}]:[]})}catch(e){}
+}
+async function playAt(i,{jingle=false,tries=0,dir=1}={}){
+  if(!queue.length)return;
+  i=((i%queue.length)+queue.length)%queue.length;qi=i;const s=queue[i];
+  audio.pause();pvMark(pvKey,"playing",false);pvMark(pvKey,"loading",false);
+  pvKey=s.key;const req=++pvReq;pvMark(s.key,"loading",true);
+  showPlayer(s,{tuning:jingle&&!!tuned});
+  const [u]=await Promise.all([previewUrl(s.key),jingle&&tuned?playJingle(byId[tuned]):null]);
+  if(req!==pvReq)return;
+  pvMark(s.key,"loading",false);showPlayer(s);
+  if(!u){
+    if(queue.length>1&&tries<10)return playAt(i+dir,{jingle:false,tries:tries+1,dir});
+    pvKey=null;audioKey=null;audio.removeAttribute("src");setPlayIcon();
+    pvEls(s.key).forEach(c=>{c.classList.add("nopv");setTimeout(()=>c.classList.remove("nopv"),1500)});
+    toast("Prévia indisponível para esta faixa");return;
+  }
+  audio.src=u;audioKey=s.key;
+  audio.play().catch(()=>{setPlayIcon();toast("Toque ▶ no player para começar")});
+  mediaMeta(s);previewUrl((queue[(i+1)%queue.length]||{}).key||"");
+}
+function playSong(k){
+  if(audioKey===k&&pvKey===k){audio.paused?audio.play().catch(()=>{}):audio.pause();return}
+  tuned=null;
+  let i=VIEW.findIndex(s=>s.key===k);
+  if(i<0){queue=[songByKey[k]];i=0}else queue=VIEW.slice();
+  playAt(i);track("previa");
+}
+function tune(id){
+  const st=byId[id];if(!st||!st.list||!st.list.length)return;
+  tuned=id;queue=st.list.slice();
+  playAt(Math.floor(Math.random()*queue.length),{jingle:true});track("sintonizar/"+id);
+}
+function stopPlayer(){pvReq++;audio.pause();pvMark(pvKey,"playing",false);pvMark(pvKey,"loading",false);pvKey=audioKey=null;tuned=null;audio.removeAttribute("src");$("player").hidden=true;document.body.classList.remove("has-player")}
+audio.addEventListener("play",()=>{pvMark(pvKey,"playing",true);setPlayIcon()});
+audio.addEventListener("pause",()=>{pvMark(pvKey,"playing",false);setPlayIcon()});
+audio.addEventListener("ended",()=>{pvMark(pvKey,"playing",false);if(queue.length>1)playAt(qi+1,{jingle:!!tuned});else setPlayIcon()});
+audio.addEventListener("timeupdate",()=>{if(!pvKey||!audio.duration)return;const p=audio.currentTime/audio.duration;pvEls(pvKey).forEach(c=>c.style.setProperty("--p",p.toFixed(3)));$("pProg").style.width=(p*100).toFixed(1)+"%"});
+$("pPlay").addEventListener("click",()=>{if(!audio.src){if(queue.length)playAt(qi);return}audio.paused?audio.play().catch(()=>{}):audio.pause()});
+$("pNext").addEventListener("click",()=>playAt(qi+1,{jingle:!!tuned}));
+$("pPrev").addEventListener("click",()=>{if(audio.currentTime>3){audio.currentTime=0;return}playAt(qi-1,{dir:-1})});
+$("pClose").addEventListener("click",stopPlayer);
+$("pBar").addEventListener("click",e=>{if(!audio.duration)return;const r=e.currentTarget.getBoundingClientRect();audio.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*audio.duration});
+if("mediaSession" in navigator){try{
+  navigator.mediaSession.setActionHandler("play",()=>audio.play());
+  navigator.mediaSession.setActionHandler("pause",()=>audio.pause());
+  navigator.mediaSession.setActionHandler("nexttrack",()=>playAt(qi+1,{jingle:!!tuned}));
+  navigator.mediaSession.setActionHandler("previoustrack",()=>playAt(qi-1,{dir:-1}));
+}catch(e){}}
+document.addEventListener("keydown",e=>{
+  if(/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)||!pvKey)return;
+  if(e.key===" "&&!/^(BUTTON|A)$/.test(document.activeElement.tagName)){e.preventDefault();audio.paused?audio.play().catch(()=>{}):audio.pause()}
+  if(e.key==="n"||e.key==="N")playAt(qi+1,{jingle:!!tuned});
+});
+/* compartilhar e exportar favoritas */
+async function shareStation(id){
+  const st=byId[id],url=new URL(id+"/",ROOT_URL).href,title=`${st.name} – músicas da rádio de GTA 6`;
+  track("compartilhar/"+id);
+  if(navigator.share){try{await navigator.share({title,text:`${title} · Dial de Leonida`,url});return}catch(e){if(e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(url);toast("Link copiado: "+url)}catch(e){prompt("Copie o link:",url)}
+}
+function favSongs(){return [...FAV].map(k=>songByKey[k]).filter(Boolean)}
+async function copyFavs(){
+  const txt=favSongs().map(s=>`${s.artist} - ${s.title}`).join("\n");
+  try{await navigator.clipboard.writeText(txt);toast(`${favSongs().length} músicas copiadas`)}catch(e){prompt("Copie a lista:",txt)}
+  track("copiar-favoritas");
+}
+function playFavs(){const l=favSongs();if(!l.length)return;tuned=null;queue=l;playAt(0);track("tocar-favoritas")}
+/* barra compacta ao rolar (celular) */
+const barEl=document.querySelector(".bar");
+let barTop=0;const measureBar=()=>{barEl.classList.remove("compact");barTop=barEl.getBoundingClientRect().top+scrollY};
+measureBar();window.addEventListener("resize",measureBar);
+window.addEventListener("scroll",()=>{const c=barEl.classList.contains("compact");if(!c&&scrollY>barTop+60)barEl.classList.add("compact");else if(c&&scrollY<barTop-40)barEl.classList.remove("compact")},{passive:true});
+/* app instalável */
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register(ROOT_URL+"sw.js",{scope:ROOT_URL}).catch(()=>{});
 
 function update(){
   document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===state.view));
   $("onlyNew").setAttribute("aria-pressed",state.onlyNew);
   $("onlyFav").setAttribute("aria-pressed",state.onlyFav);
   $("favN").textContent=FAV.size?`(${FAV.size})`:"";
-  const want=state.station?"#"+state.station:"";
-  if(location.hash!==want) history.replaceState(null,"",want||location.pathname+location.search);
+  const want=new URL(state.station?state.station+"/":"",ROOT_URL).pathname;
+  if(location.pathname!==want||location.hash) history.replaceState(null,"",want+location.search);
+  const h1=state.station?`${esc(byId[state.station].name)} <span class="fq">músicas da rádio de GTA 6</span>`:`Dial de Leonida <span class="fq">todas as músicas de GTA 6</span>`;
+  if($("h1").innerHTML!==h1)$("h1").innerHTML=h1;
+  document.title=state.station?`${byId[state.station].name} – músicas da rádio de GTA 6 · Dial de Leonida`:DEFAULT_TITLE;
   $("clear").style.display=state.q?"block":"none";
   $("kbd").style.display=state.q?"none":"";
   closePlat();renderGenres();renderDial();renderMain();observeCovers();
