@@ -13,7 +13,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const pretty = s => s.replace(/'/g, "’");
 const today = new Date().toISOString().slice(0, 10);
 
-function meta({ title, desc, url, img }) {
+function meta({ title, desc, url, img, alt, ld }) {
   return `<!--META-->
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -25,9 +25,13 @@ function meta({ title, desc, url, img }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${img}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="${esc(alt)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="${esc(alt)}">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 <!--/META-->`;
 }
 const swapMeta = (h, m) => h.replace(/<!--META-->[\s\S]*?<!--\/META-->/, m);
@@ -42,7 +46,13 @@ for (const st of S) {
     ? `${st.name}, rádio de conversa de GTA 6: ${st.desc}. Veja também as músicas das outras rádios.`
     : `Todas as ${n} músicas da ${st.name} (${st.desc.toLowerCase()}) em GTA 6, com ${top.join(", ")} e mais. Ouça prévias e abra no Spotify, Apple Music, Deezer ou YouTube.`;
   const url = SITE + st.id + "/";
-  let h = swapMeta(html, meta({ title, desc, url, img: SITE + "og/" + st.id + ".png" }));
+  const ld = st.talk
+    ? { "@context": "https://schema.org", "@type": "RadioChannel", name: st.name, description: st.desc, url, inLanguage: "pt-BR" }
+    : { "@context": "https://schema.org", "@type": "MusicPlaylist", name: `${st.name} (GTA 6)`, description: desc, url, inLanguage: "pt-BR", numTracks: n,
+        isPartOf: { "@type": "WebSite", name: "Dial de Leonida", url: SITE },
+        track: st.list.map((s, i) => ({ "@type": "MusicRecording", position: i + 1, name: pretty(s.title), byArtist: { "@type": "MusicGroup", name: pretty(s.artist) } })) };
+  const alt = `${st.name}: ${st.talk ? "rádio de conversa" : n + " músicas"} de GTA 6, com capas de álbuns`;
+  let h = swapMeta(html, meta({ title, desc, url, img: SITE + "og/" + st.id + ".jpg", alt, ld }));
   h = h.replace(/href="(favicon\.svg|apple-touch-icon\.png|manifest\.webmanifest)"/g, 'href="../$1"');
   h = h.replace('<h1 id="h1">Dial de Leonida <span class="fq">todas as músicas de GTA 6</span></h1>', `<h1 id="h1">${esc(st.name)} <span class="fq">músicas da rádio de GTA 6</span></h1>`);
   const list = st.talk ? `<p class="talk">Rádio de conversa, sem lista de músicas. ${esc(st.desc)}.</p>`
@@ -90,7 +100,8 @@ p{font-size:26px;color:#e8dcf5;margin:0;line-height:1.35}
 <div class="brand"><i></i>Dial de Leonida</div></body></html>`;
 function shot(name, htmlStr) {
   const f = path.join(tmp, name + ".html"); fs.writeFileSync(f, htmlStr);
-  execFileSync(browser, ["--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", `--user-data-dir=${path.join(tmp, "prof")}`, "--virtual-time-budget=6000", "--window-size=1200,630", `--screenshot=${path.resolve("og", name + ".png")}`, "file://" + f], { stdio: "ignore", timeout: 60000 });
+  execFileSync(browser, ["--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars", `--user-data-dir=${path.join(tmp, "prof")}`, "--virtual-time-budget=6000", "--window-size=1200,630", `--screenshot=${path.join(tmp, name + ".png")}`, "file://" + f], { stdio: "ignore", timeout: 60000 });
+  execFileSync("magick", [path.join(tmp, name + ".png"), "-strip", "-quality", "82", "-sampling-factor", "4:2:0", path.resolve("og", name + ".jpg")]); // JPG ~100 KB: WhatsApp ignora imagens grandes
 }
 const artsOf = list => [...new Set(list.map(s => covers[s.key]).filter(Boolean))];
 const allArts = artsOf(SONGS); const pickSpread = (a, n) => Array.from({ length: Math.min(n, a.length) }, (_, i) => a[Math.floor(i * a.length / n)]);

@@ -13,22 +13,28 @@
 <meta property="og:title" content="Honey FM · Liquid City – músicas da rádio de GTA 6 · Dial de Leonida">
 <meta property="og:description" content="Todas as 8 músicas da Honey FM · Liquid City (programa de liquid wilson na honey fm) em GTA 6, com Liquid Wilson e mais. Ouça prévias e abra no Spotify, Apple Music, Deezer ou YouTube.">
 <meta property="og:url" content="https://npbandeira.github.io/gta6-radios/liquid/">
-<meta property="og:image" content="https://npbandeira.github.io/gta6-radios/og/liquid.png">
+<meta property="og:image" content="https://npbandeira.github.io/gta6-radios/og/liquid.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Honey FM · Liquid City: 8 músicas de GTA 6, com capas de álbuns">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Honey FM · Liquid City: 8 músicas de GTA 6, com capas de álbuns">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicPlaylist","name":"Honey FM · Liquid City (GTA 6)","description":"Todas as 8 músicas da Honey FM · Liquid City (programa de liquid wilson na honey fm) em GTA 6, com Liquid Wilson e mais. Ouça prévias e abra no Spotify, Apple Music, Deezer ou YouTube.","url":"https://npbandeira.github.io/gta6-radios/liquid/","inLanguage":"pt-BR","numTracks":8,"isPartOf":{"@type":"WebSite","name":"Dial de Leonida","url":"https://npbandeira.github.io/gta6-radios/"},"track":[{"@type":"MusicRecording","position":1,"name":"Come In Liquid City (Theme Song)","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":2,"name":"Finger Bang My Heart","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":3,"name":"Girl In Gloriana","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":4,"name":"Liquids Words of Wisdom","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":5,"name":"Oochie Coochie Man","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":6,"name":"Sex Specs","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":7,"name":"Sexification","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}},{"@type":"MusicRecording","position":8,"name":"Titties For Liquid","byArtist":{"@type":"MusicGroup","name":"Liquid Wilson"}}]}</script>
 <!--/META-->
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#e23e78">
+<meta name="apple-mobile-web-app-title" content="Dial de Leonida">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;500;700&display=swap"></noscript>
 <style>
 :root{
   --bg:#fbf5f1; --surface:#ffffff; --surface-2:#f4ebe6; --ink:#24163d; --muted:#6c5f80;
-  --line:#e7dcd6; --accent:#e23e78; --accent-ink:#ffffff; --sun:#ff9f5a; --sea:#0e9e95;
+  --line:#e7dcd6; --accent-t:#c2185b; --sea-t:#08736c; --accent:#e23e78; --accent-ink:#ffffff; --sun:#ff9f5a; --sea:#0e9e95;
   --chip:#efe4de; --mark:#ffd9a8;
   color-scheme:light;
   box-sizing:border-box;
@@ -38,13 +44,13 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:#1b1230; --surface:#251a3f; --surface-2:#2e2250; --ink:#f6eefc; --muted:#b4a6cc;
-    --line:#3a2d5c; --accent:#ff5c94; --accent-ink:#1b1230; --sun:#ffb27a; --sea:#3fe0d2;
+    --line:#3a2d5c; --accent-t:#ff5c94; --sea-t:#3fe0d2; --accent:#ff5c94; --accent-ink:#1b1230; --sun:#ffb27a; --sea:#3fe0d2;
     --chip:#30245a; --mark:#7a3d5f; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#1b1230; --surface:#251a3f; --surface-2:#2e2250; --ink:#f6eefc; --muted:#b4a6cc;
-  --line:#3a2d5c; --accent:#ff5c94; --accent-ink:#1b1230; --sun:#ffb27a; --sea:#3fe0d2;
+  --line:#3a2d5c; --accent-t:#ff5c94; --sea-t:#3fe0d2; --accent:#ff5c94; --accent-ink:#1b1230; --sun:#ffb27a; --sea:#3fe0d2;
   --chip:#30245a; --mark:#7a3d5f; color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:inherit}
@@ -101,7 +107,7 @@ button,input{font:inherit;color:inherit}
 main{padding:18px 0 60px}
 .summary{color:var(--muted);font-size:14px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .summary b{color:var(--ink)}
-.linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0}
+.linkbtn{border:0;background:none;color:var(--accent-t);font-weight:700;cursor:pointer;padding:0}
 .grp{margin:0 0 26px;content-visibility:auto;contain-intrinsic-size:auto 900px}
 .grp h2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em}
 .grp h2 .dot{width:12px;height:12px;border-radius:50%;background:var(--c);align-self:center;flex:0 0 auto}
@@ -109,7 +115,7 @@ main{padding:18px 0 60px}
 .grp h2 .acts{margin-left:auto;display:flex;gap:6px;align-self:center}
 .chipbtn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:7px 12px;font:700 13px Manrope,sans-serif;cursor:pointer;background:var(--chip);color:var(--ink);text-decoration:none;white-space:nowrap}
 .chipbtn:hover{background:color-mix(in srgb,var(--c,var(--accent)) 22%,var(--chip))}
-.chipbtn.tune{background:var(--c,var(--accent));color:#fff}
+.chipbtn.tune{background:var(--c,var(--accent));color:var(--tc,#fff)}
 .chipbtn.tune:hover{filter:brightness(1.08);background:var(--c,var(--accent))}
 .chipbtn svg{width:15px;height:15px}
 .favbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:-4px 0 18px}
@@ -124,8 +130,11 @@ main{padding:18px 0 60px}
 .pcov{width:46px;height:46px;border-radius:10px;flex:0 0 auto;background:linear-gradient(135deg,var(--c,var(--accent)),var(--sun)) center/cover;display:grid;place-items:center;color:#fff;font:800 16px "Bricolage Grotesque",sans-serif}
 .pinfo{flex:1;min-width:0}
 .pinfo b,.pinfo span,.pinfo em{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pinfo em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--c,var(--accent))}
+.pinfo em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.pinfo em::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c,var(--accent));margin-right:6px;vertical-align:1px}
 .pinfo span{color:var(--muted);font-size:13.5px}
+.pinfo em span{display:inline;color:inherit;font-size:inherit}
+.psrc{color:var(--muted);text-decoration:underline;text-transform:none;letter-spacing:0;font-weight:600;margin-left:6px}
 .pctl{display:flex;align-items:center;gap:4px}
 .pctl button,.pclose{border:0;background:none;color:var(--ink);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
 .pctl button:hover,.pclose:hover{background:var(--chip)}
@@ -141,7 +150,7 @@ body.has-player .toast{bottom:100px}
 .song{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px solid var(--line);min-width:0}
 .song .t{font-weight:700;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .song .a{display:block;color:var(--muted);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;border:0;background:none;padding:0;text-align:left;max-width:100%}
-.song .a:hover{color:var(--accent);text-decoration:underline}
+.song .a:hover{color:var(--accent-t);text-decoration:underline}
 .song .body{flex:1;min-width:0}
 .tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:3px}
 .tag{font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--chip);color:var(--muted);border:0;cursor:pointer}
@@ -159,6 +168,7 @@ button.cover{border:0;padding:0;cursor:pointer}
 @keyframes pulse{to{opacity:.35}}
 .cover .pvb{position:absolute;left:0;bottom:0;height:3px;width:calc(var(--p,0)*100%);background:var(--sun);z-index:4}
 .cover.nopv .pvi{background:rgb(20 10 40/.6)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgb(0 0 0/.25);animation:fadein .15s;max-width:calc(100vw - 32px)}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
 .fav{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:0;background:none;cursor:pointer;color:var(--muted);font-size:17px;line-height:1}
@@ -174,9 +184,10 @@ button.cover{border:0;padding:0;cursor:pointer}
 .plat .hd{padding:6px 10px 8px;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line);margin-bottom:4px;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .plat a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;color:inherit;text-decoration:none;font-weight:700;font-size:14px}
 .plat a:hover,.plat a:focus-visible{background:var(--chip)}
-.plat .dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800;flex:0 0 auto}
+.plat .ico{width:22px;height:22px;flex:0 0 auto;display:grid;place-items:center}
+.plat .ico svg{width:22px;height:22px}
 .plat .k{margin-left:auto;font-size:11.5px;font-weight:500;color:var(--muted)}
-.plat .k.ok{color:var(--sea);font-weight:700}
+.plat .k.ok{color:var(--sea-t);font-weight:700}
 mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 .talk{background:var(--surface-2);border-radius:14px;padding:14px 16px;color:var(--muted);max-width:60ch}
 .empty{text-align:center;padding:60px 20px;color:var(--muted)}
@@ -201,6 +212,16 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px;border-top:1px soli
   .bar.compact .st .k,.bar.compact .st .q{display:none}
   .grp h2 .acts{margin-left:0;flex-basis:100%}
   .pctl .pv{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media (pointer:coarse){
+  .fav,.yt{width:44px;height:44px}
+  .chipbtn,.toggle,.g,.plat a{min-height:44px}
+  .pctl button,.pclose{width:44px;height:44px}
+  .pctl .pp{width:48px;height:48px}
+  .tag{padding:4px 9px}
 }
 @media (prefers-reduced-motion:no-preference){
   .st,.g,.seg button{transition:background .15s,border-color .15s,opacity .15s}
@@ -236,7 +257,8 @@ footer{color:var(--muted);font-size:13px;padding:20px 0 40px;border-top:1px soli
   </div>
 </div>
 
-<main class="wrap" id="main" aria-live="polite"><section class="grp"><h2>Honey FM · Liquid City<small>Programa de Liquid Wilson na Honey FM · 8 faixas</small></h2><ol><li>Liquid Wilson – Come In Liquid City (Theme Song) ★</li><li>Liquid Wilson – Finger Bang My Heart ★</li><li>Liquid Wilson – Girl In Gloriana ★</li><li>Liquid Wilson – Liquids Words of Wisdom ★</li><li>Liquid Wilson – Oochie Coochie Man ★</li><li>Liquid Wilson – Sex Specs ★</li><li>Liquid Wilson – Sexification ★</li><li>Liquid Wilson – Titties For Liquid ★</li></ol></section></main>
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+<main class="wrap" id="main"></main>
 <footer class="wrap">Fonte: lista publicada pela Rolling Stone Brasil / Terra em 24 nov. 2026. ★ indica faixa inédita, exclusiva do jogo. “Músicas adicionais” são faixas que tocam no jogo fora das rádios. Capas, prévias de 30 s e links diretos vêm do Deezer, do Apple Music e do Spotify, encontrados automaticamente; alguns podem não corresponder à faixa. Toque na capa para ouvir a prévia.<br><br><b>Projeto de fã, sem fins lucrativos.</b> Não tem ligação com a Rockstar Games nem com a Take-Two Interactive. GTA, Grand Theft Auto, os nomes das rádios e as músicas pertencem aos seus respectivos donos. As prévias de 30 s são servidas pelo Deezer e pelo Apple Music.</footer>
 <button class="top" id="top" aria-label="Voltar ao topo">↑</button>
 
@@ -1152,6 +1174,8 @@ const state={q:"",genre:null,station:null,onlyNew:false,onlyFav:false,view:"radi
 let FAV=new Set();
 try{FAV=new Set(JSON.parse(localStorage.getItem("gta6fav")||"[]"))}catch(e){}
 function saveFav(){try{localStorage.setItem("gta6fav",JSON.stringify([...FAV]))}catch(e){}}
+const onColor=h=>{const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);const L=.2126*c[0]+.7152*c[1]+.0722*c[2];return 1.05/(L+.05)>=4.5?"#fff":"#1b1230"};
+const SMOOTH=matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
 const ROOT_URL=new URL(window.ROOT||"./",location.href).href; // raiz do site (as páginas por rádio ficam em /<id>/)
 const DEFAULT_TITLE=document.title;
 const fromHash=()=>{const h=location.hash.slice(1);state.station=byId[h]?h:(byId[window.PRESET]?window.PRESET:null)};
@@ -1192,7 +1216,7 @@ $("dial").addEventListener("click",e=>{
   const b=e.target.closest(".st"); if(!b) return;
   const id=b.dataset.s||null;
   state.station=state.station===id?null:id;
-  update(); window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});
+  update(); window.scrollTo({top:$("main").offsetTop-200,behavior:SMOOTH});
 });
 
 function matches(s){
@@ -1237,13 +1261,15 @@ fetch(ROOT_URL+"covers.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch
   document.querySelectorAll(".cover[data-k]").forEach(c=>{const u=SHARED[c.dataset.k];if(u&&!c.querySelector("img"))addImg(c,u)});
   pump();
 });
-function addImg(c,url){const i=new Image();i.alt="";i.onerror=()=>i.remove();i.src=url;c.appendChild(i)}
+/* capas só baixam quando chegam perto da tela (o loading="lazy" nativo não segura imagens criadas via JS) */
+const imgIO="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;imgIO.unobserve(e.target);e.target.querySelectorAll("img[data-src]").forEach(i=>{i.src=i.dataset.src;i.removeAttribute("data-src")})}),{rootMargin:"600px 0px"}):null;
+function addImg(c,url){const i=new Image();i.alt="";i.decoding="async";i.onerror=()=>i.remove();if(imgIO){i.dataset.src=url;c.appendChild(i);imgIO.observe(c)}else{i.src=url;c.appendChild(i)}}
 function saveCov(){clearTimeout(covSaveT);covSaveT=setTimeout(()=>{try{localStorage.setItem(COVER_KEY,JSON.stringify(COV))}catch(e){}},600)}
 function cover(s){
   const st=byId[s.st],h=hashStr(s.artist);
   const c2=`hsl(${h%360} 70% 42%)`;
   const url=(SHARED&&SHARED[s.key])||COV[s.key];
-  const img=url?`<img src="${esc(url)}" alt="" loading="lazy" onerror="this.remove()">`:"";
+  const img=url?`<img data-src="${esc(url)}" alt="" decoding="async" onerror="this.remove()">`:"";
   const on=pvKey===s.key;
   return `<button class="cover${on&&!audio.paused?" playing":""}" data-k="${esc(s.key)}" data-a="${esc(s.artist)}" data-t="${esc(s.title)}" style="--c:${st.c};--c2:${c2};--ang:${(h%4)*45+100}deg" aria-label="${on&&!audio.paused?"Pausar":"Tocar"} prévia de ${esc(s.title)}" title="Prévia de 30 s">${esc(initials(s.artist))}${img}<span class="pvi" aria-hidden="true"><svg class="pl" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span class="pvb"></span></button>`;
 }
@@ -1291,6 +1317,8 @@ async function lookup(a,t){
 const pending=new Set(),covQ=[];let active=0;
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);request(e.target)}}),{rootMargin:"400px"}):null;
 function observeCovers(){
+  if(imgIO) document.querySelectorAll(".cover img[data-src]").forEach(i=>imgIO.observe(i.parentNode));
+  else document.querySelectorAll(".cover img[data-src]").forEach(i=>{i.src=i.dataset.src;i.removeAttribute("data-src")});
   if(!io) return;
   document.querySelectorAll(".cover[data-k]").forEach(el=>{if(!known(el.dataset.k))io.observe(el)});
 }
@@ -1337,7 +1365,7 @@ function renderMain(){
       const list=st.list.filter(matches);
       if(!list.length) return;
       total+=list.length;VIEW.push(...list);
-      html+=`<section class="grp" style="--c:${st.c}" id="r-${st.id}"><h2><span class="dot"></span>${esc(st.name)}<small>${esc(st.desc)} · ${list.length} ${list.length===1?"faixa":"faixas"}</small>${st.id==="extras"||st.id==="liquid"?"":`<span class="acts"><button class="chipbtn tune" data-tune="${st.id}" title="Toca prévias da rádio em sequência">${ICON.radio}Sintonizar</button><button class="chipbtn" data-share="${st.id}" aria-label="Compartilhar ${esc(st.name)}">${ICON.share}<span>Compartilhar</span></button></span>`}</h2><div class="list">${list.map(s=>songRow(s,false)).join("")}</div></section>`;
+      html+=`<section class="grp" style="--c:${st.c};--tc:${onColor(st.c)}" id="r-${st.id}"><h2><span class="dot"></span>${esc(st.name)}<small>${esc(st.desc)} · ${list.length} ${list.length===1?"faixa":"faixas"}</small>${st.id==="extras"||st.id==="liquid"?"":`<span class="acts"><button class="chipbtn tune" data-tune="${st.id}" title="Toca prévias da rádio em sequência">${ICON.radio}Sintonizar</button><button class="chipbtn" data-share="${st.id}" aria-label="Compartilhar ${esc(st.name)}">${ICON.share}<span>Compartilhar</span></button></span>`}</h2><div class="list">${list.map(s=>songRow(s,false)).join("")}</div></section>`;
     });
   } else {
     const list=stations.flatMap(st=>st.list.filter(matches));
@@ -1359,9 +1387,11 @@ function renderMain(){
   if(state.onlyFav) parts.push("favoritas");
   if(state.q) parts.push(`“${esc(state.q)}”`);
   const summary=`<p class="summary"><span><b>${total}</b> ${total===1?"faixa":"faixas"}${parts.length?" em "+parts.join(", "):""}</span>${(parts.length)?`<button class="linkbtn" id="reset">Limpar filtros</button>`:""}</p>`;
-  const favbar=state.onlyFav&&FAV.size?`<div class="favbar"><button class="chipbtn tune" data-favact="play">${ICON.play.replace("<svg",'<svg fill="currentColor"')}Tocar favoritas</button><button class="chipbtn" data-favact="copy">Copiar lista</button><a class="chipbtn" href="https://www.tunemymusic.com/pt/transfer" target="_blank" rel="noopener">Levar para Spotify, YouTube… ↗</a><small>Para criar a playlist no seu app: copie a lista e, no TuneMyMusic, escolha “Texto livre” como origem.</small></div>`:"";
+  const favbar=state.onlyFav&&FAV.size?`<div class="favbar" style="--c:#c2185b"><button class="chipbtn tune" data-favact="play">${ICON.play.replace("<svg",'<svg fill="currentColor"')}Tocar favoritas</button><button class="chipbtn" data-favact="copy">Copiar lista</button><a class="chipbtn" href="https://www.tunemymusic.com/pt/transfer" target="_blank" rel="noopener">Levar para Spotify, YouTube… ↗</a><small>Para criar a playlist no seu app: copie a lista e, no TuneMyMusic, escolha “Texto livre” como origem.</small></div>`:"";
   const pick=state.pick?`<div class="pick"><p>🎲 Música sorteada · ${esc(byId[state.pick.st].name)}</p>${songRow(state.pick,false)}</div>`:"";
   const emptyMsg=state.onlyFav&&!FAV.size?"Toque no ♡ ao lado de uma música para salvá-la aqui.":"Confira a grafia ou remova um filtro.";
+  const liveTxt=`${total} ${total===1?"faixa":"faixas"}${parts.length?" em "+parts.join(", ").replace(/<[^>]+>|&[a-z]+;/g,""):""}`;
+  if($("live").textContent!==liveTxt)$("live").textContent=liveTxt;
   $("main").innerHTML= pick+(total||(!filtering&&html) ? summary+favbar+html :
     `<div class="empty"><b>Nenhuma faixa encontrada</b>${emptyMsg}<br><br><button class="linkbtn" id="reset">Limpar filtros</button></div>`);
 }
@@ -1380,9 +1410,9 @@ $("main").addEventListener("click",e=>{
   const fv=e.target.closest("[data-fav]");
   if(fv){const k=fv.dataset.fav;FAV.has(k)?FAV.delete(k):FAV.add(k);saveFav();update();return}
   const a=e.target.closest("[data-artist]");
-  if(a){state.q=a.dataset.artist;state.station=null;state.genre=null;$("q").value=state.q;update();window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});return}
+  if(a){state.q=a.dataset.artist;state.station=null;state.genre=null;$("q").value=state.q;update();window.scrollTo({top:$("main").offsetTop-200,behavior:SMOOTH});return}
   const g=e.target.closest("[data-goto]");
-  if(g){state.station=g.dataset.goto;state.genre=null;state.q="";$("q").value="";state.view="radio";update();window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});return}
+  if(g){state.station=g.dataset.goto;state.genre=null;state.q="";$("q").value="";state.view="radio";update();window.scrollTo({top:$("main").offsetTop-200,behavior:SMOOTH});return}
   if(e.target.id==="reset"){state.q="";state.genre=null;state.station=null;state.onlyNew=false;state.onlyFav=false;state.pick=null;$("q").value="";update()}
 });
 
@@ -1393,7 +1423,7 @@ $("rand").addEventListener("click",()=>{
   const pool=S.filter(s=>(!state.genre||s.genre===state.genre)&&(!state.station||s.id===state.station)).flatMap(s=>s.list.filter(matches));
   if(!pool.length) return;
   state.pick=pool[Math.floor(Math.random()*pool.length)];update();
-  window.scrollTo({top:$("main").offsetTop-200,behavior:"smooth"});
+  window.scrollTo({top:$("main").offsetTop-200,behavior:SMOOTH});
 });
 window.addEventListener("hashchange",()=>{fromHash();update()});
 let t;
@@ -1404,12 +1434,20 @@ document.addEventListener("keydown",e=>{
   if(e.key==="Escape"&&document.activeElement===$("q")){$("q").value="";state.q="";update()}
 });
 window.addEventListener("scroll",()=>{$("top").style.display=scrollY>900?"block":"none"},{passive:true});
-$("top").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+$("top").addEventListener("click",()=>window.scrollTo({top:0,behavior:SMOOTH}));
 
 /* ---------- Ouvir em… (links diretos de links.json, busca como reserva) ---------- */
 let LINKS={};
 fetch(ROOT_URL+"links.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(d=>{LINKS=d||{}}).catch(()=>{});
 const songByKey={};SONGS.forEach(s=>{songByKey[s.key]=songByKey[s.key]||s});
+const BRAND={ // marcas oficiais (Simple Icons, CC0), sem alteração, nas cores das marcas
+  sp:'<svg viewBox="0 0 24 24" fill="#1ED760"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>',
+  yt:'<svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>',
+  ytm:'<svg viewBox="0 0 24 24" fill="#FF0000"><path d="M12 0C5.376 0 0 5.376 0 12s5.376 12 12 12 12-5.376 12-12S18.624 0 12 0zm0 19.104c-3.924 0-7.104-3.18-7.104-7.104S8.076 4.896 12 4.896s7.104 3.18 7.104 7.104-3.18 7.104-7.104 7.104zm0-13.332c-3.432 0-6.228 2.796-6.228 6.228S8.568 18.228 12 18.228s6.228-2.796 6.228-6.228S15.432 5.772 12 5.772zM9.684 15.54V8.46L15.816 12l-6.132 3.54z"/></svg>',
+  am:'<svg viewBox="0 0 24 24" fill="#FA243C"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg>',
+  dz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+  sl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>'
+};
 let platEl=null,platBtn=null;
 function closePlat(){if(!platEl)return;platEl.remove();platEl=null;if(platBtn){platBtn.setAttribute("aria-expanded","false");platBtn=null}}
 function openPlat(btn){
@@ -1417,16 +1455,16 @@ function openPlat(btn){
   const s=songByKey[btn.dataset.play];if(!s)return;
   const L=LINKS[s.key]||{},q=encodeURIComponent(mainArtist(s.artist)+" "+cleanTitle(s.title));
   const items=[
-    ["Spotify","#1db954","S",L.s?`https://open.spotify.com/track/${L.s}`:`https://open.spotify.com/search/${q}`,!!L.s],
-    ["YouTube","#ff0033","▶",`https://www.youtube.com/results?search_query=${q}`,false],
-    ["YouTube Music","#ff0033","♪",`https://music.youtube.com/search?q=${q}`,false],
-    ["Apple Music","#fa2d48","A",L.a?`https://music.apple.com/br/album/${L.a}`:`https://music.apple.com/br/search?term=${q}`,!!L.a],
-    ["Deezer","#a238ff","D",L.d?`https://www.deezer.com/track/${L.d}`:`https://www.deezer.com/search/${q}`,!!L.d],
+    ["Spotify","sp",L.s?`https://open.spotify.com/track/${L.s}`:`https://open.spotify.com/search/${q}`,!!L.s],
+    ["YouTube","yt",`https://www.youtube.com/results?search_query=${q}`,false],
+    ["YouTube Music","ytm",`https://music.youtube.com/search?q=${q}`,false],
+    ["Apple Music","am",L.a?`https://music.apple.com/br/album/${L.a}`:`https://music.apple.com/br/search?term=${q}`,!!L.a],
+    ["Deezer","dz",L.d?`https://www.deezer.com/track/${L.d}`:`https://www.deezer.com/search/${q}`,!!L.d],
   ];
-  if(L.d) items.push(["Todas as plataformas","#6c5f80","+",`https://song.link/d/${L.d}`,null]);
+  if(L.d) items.push(["Todas as plataformas","sl",`https://song.link/d/${L.d}`,null]);
   platEl=document.createElement("div");platEl.className="plat";platEl.setAttribute("role","menu");
-  platEl.innerHTML=`<div class="hd">${esc(s.artist)} — ${esc(s.title)}</div>`+items.map(([n,c,i,u,direct])=>
-    `<a role="menuitem" href="${esc(u)}" target="_blank" rel="noopener"><span class="dot" style="background:${c}">${i}</span>${n}<span class="k${direct?" ok":""}">${direct===null?"song.link ↗":direct?"faixa ↗":"busca"}</span></a>`).join("");
+  platEl.innerHTML=`<div class="hd">${esc(s.artist)} — ${esc(s.title)}</div>`+items.map(([n,ic,u,direct])=>
+    `<a role="menuitem" href="${esc(u)}" target="_blank" rel="noopener"><span class="ico" aria-hidden="true">${BRAND[ic]}</span>${n}<span class="k${direct?" ok":""}">${direct===null?"song.link ↗":direct?"faixa ↗":"busca"}</span></a>`).join("");
   document.body.appendChild(platEl);
   const r=btn.getBoundingClientRect(),w=platEl.offsetWidth,h=platEl.offsetHeight;
   let top=r.bottom+6;if(top+h>innerHeight-8)top=Math.max(8,r.top-h-6);
@@ -1463,10 +1501,10 @@ function pvEls(k){return document.querySelectorAll(`.cover[data-k="${CSS.escape(
 function pvMark(k,cls,on){if(k)pvEls(k).forEach(c=>{c.classList.toggle(cls,on);if(cls==="playing"){c.setAttribute("aria-label",(on?"Pausar":"Tocar")+" prévia de "+c.dataset.t);if(!on)c.style.removeProperty("--p")}})}
 async function previewUrl(k){
   if(pvCache[k]&&(pvCache[k].t>Date.now()-3600e3)) return pvCache[k].u;
-  const L=LINKS[k]||{};let u=null;
-  if(L.d){try{const d=await jsonp(`https://api.deezer.com/track/${L.d}?output=jsonp`,"callback=");u=d&&d.preview||null}catch(e){}}
-  if(!u&&L.a){const id=String(L.a).split("i=")[1];if(id){try{const d=await jsonp(`https://itunes.apple.com/lookup?id=${id}&country=BR`,"callback=");const r=d&&d.results&&d.results[0];u=r&&r.previewUrl||null}catch(e){}}}
-  pvCache[k]={u,t:Date.now()};return u;
+  const L=LINKS[k]||{};let u=null,src=null;
+  if(L.d){try{const d=await jsonp(`https://api.deezer.com/track/${L.d}?output=jsonp`,"callback=");u=d&&d.preview||null;if(u)src={n:"Deezer",href:`https://www.deezer.com/track/${L.d}`}}catch(e){}}
+  if(!u&&L.a){const id=String(L.a).split("i=")[1];if(id){try{const d=await jsonp(`https://itunes.apple.com/lookup?id=${id}&country=BR`,"callback=");const r=d&&d.results&&d.results[0];u=r&&r.previewUrl||null;if(u)src={n:"Apple Music",href:`https://music.apple.com/br/album/${L.a}`}}catch(e){}}}
+  pvCache[k]={u,src,t:Date.now()};return u;
 }
 /* vinheta original: chiado de sintonia + três notas derivadas do nome da rádio */
 let actx=null;
@@ -1492,7 +1530,7 @@ document.body.insertAdjacentHTML("beforeend",`<div class="player" id="player" hi
   <div class="pbar" id="pBar" title="Clique para avançar"><span id="pProg"></span></div>
   <div class="wrap pin">
     <span class="pcov" id="pCov" aria-hidden="true"></span>
-    <div class="pinfo"><em id="pSt"></em><b id="pT"></b><span id="pA"></span></div>
+    <div class="pinfo"><em><span id="pSt"></span><a id="pSrc" class="psrc" target="_blank" rel="noopener" hidden></a></em><b id="pT"></b><span id="pA"></span></div>
     <div class="pctl"><button id="pPrev" class="pv" aria-label="Faixa anterior">${ICON.prev}</button><button id="pPlay" class="pp" aria-label="Pausar">${ICON.pause}</button><button id="pNext" aria-label="Próxima faixa">${ICON.next}</button></div>
     <button class="pclose" id="pClose" aria-label="Fechar player">✕</button>
   </div></div>`);
@@ -1503,7 +1541,7 @@ function showPlayer(s,{tuning=false}={}){
   $("pT").textContent=tuning?"Sintonizando…":s.title;$("pA").textContent=tuning?byId[tuned].desc:s.artist;
   const art=(SHARED&&SHARED[s.key])||COV[s.key];
   $("pCov").style.backgroundImage=art&&!tuning?`url("${art}")`:"";$("pCov").textContent=art&&!tuning?"":initials(tuning?byId[tuned].name:s.artist);
-  $("pProg").style.width="0";
+  $("pProg").style.width="0";$("pSrc").hidden=true;
 }
 function setPlayIcon(){const on=!audio.paused;$("pPlay").innerHTML=on?ICON.pause:ICON.play;$("pPlay").setAttribute("aria-label",on?"Pausar":"Tocar")}
 function mediaMeta(s){
@@ -1528,6 +1566,7 @@ async function playAt(i,{jingle=false,tries=0,dir=1}={}){
   }
   audio.src=u;audioKey=s.key;
   audio.play().catch(()=>{setPlayIcon();toast("Toque ▶ no player para começar")});
+  const sr=(pvCache[s.key]||{}).src;$("pSrc").hidden=!sr;if(sr){$("pSrc").textContent="Prévia via "+sr.n+" ↗";$("pSrc").href=sr.href}
   mediaMeta(s);previewUrl((queue[(i+1)%queue.length]||{}).key||"");
 }
 function playSong(k){
